@@ -193,7 +193,7 @@ export function LeanPage({ onVoterClick }: LeanPageProps) {
             <table className="vote-table lean-table">
               <thead>
                 <tr>
-                  <th>#</th>
+                  <th>Rank</th>
                   <th>Voter</th>
                   <th className="lean-sortable" onClick={() => setSort("net")}>Net pts{arrow("net")}</th>
                   <th className="lean-sortable" onClick={() => setSort("ballots")}
