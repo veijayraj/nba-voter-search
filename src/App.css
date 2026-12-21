@@ -1397,7 +1397,7 @@ button {
   margin-bottom: var(--spacing-lg);
 }
 
-.lean-card .vote-table-wrapper { margin-bottom: var(--spacing-md); border: none; overflow: visible; }
+.lean-card .vote-table-wrapper { margin-top: var(--spacing-md); margin-bottom: var(--spacing-md); border: none; overflow: visible; }
 
 .lean-card-title {
   font-family: var(--font-display);
@@ -1406,12 +1406,13 @@ button {
   letter-spacing: 0.04em;
   text-transform: uppercase;
   color: var(--dark);
-  margin: 0 0 var(--spacing-md);
+  margin: 0 0 var(--spacing-xs);
+  text-align: left;
 }
 
 .lean-card-sub {
   color: var(--slate);
-  margin: calc(-1 * var(--spacing-sm)) 0 var(--spacing-md);
+  margin: 0 0 var(--spacing-xs);
   font-size: 0.85rem;
 }
 
@@ -1509,4 +1510,14 @@ body.lean-shot .lean-shot-hint {
   text-align: center;
   color: var(--slate);
   font-size: 0.75rem;
+}
+
+.lean-card-line {
+  font-family: var(--font-display);
+  font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--dark3);
+  margin: 0 0 var(--spacing-xs);
+  text-align: left;
 }

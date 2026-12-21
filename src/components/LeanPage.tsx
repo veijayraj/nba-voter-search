@@ -202,9 +202,9 @@ export function LeanPage({ onVoterClick }: LeanPageProps) {
       ) : result && rows.length > 0 ? (
         <>
           <div className="lean-card">
-          <h2 className="lean-card-title">
-            Lean towards {kind === "team" ? "the " : ""}{targetLabel} {yearFrom === yearTo ? `in ${yearFrom}` : `between ${yearFrom} and ${yearTo}`}
-          </h2>
+          <h2 className="lean-card-title">Lean Score</h2>
+          <p className="lean-card-line">({yearFrom === yearTo ? yearFrom : `${yearFrom}-${yearTo}`})</p>
+          <p className="lean-card-line">{kind === "team" ? "Team" : "Player"}: {targetLabel}</p>
           {awards && <p className="lean-card-sub">{activeAwards.join(", ")} only</p>}
           <div className="vote-table-wrapper">
             <table className="vote-table lean-table">
