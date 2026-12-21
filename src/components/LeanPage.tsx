@@ -170,10 +170,6 @@ export function LeanPage({ onVoterClick }: LeanPageProps) {
         <div className="lean-empty">Pick a player to see which voters favor or criticize them.</div>
       ) : result && rows.length > 0 ? (
         <>
-          <div className="results-count">
-            <strong>{rows.length}</strong> voters · {targetLabel} · {yearFrom === yearTo ? yearFrom : `${yearFrom}–${yearTo}`}
-            {" · "}panel median <strong>{fmt(result.median)}</strong> pts/ballot, spread (σ) <strong>{result.stdev.toFixed(2)}</strong>
-          </div>
           <div className="vote-table-wrapper">
             <table className="vote-table lean-table">
               <thead>
