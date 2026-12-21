@@ -130,6 +130,7 @@ export interface VoterLean {
   voter: string;
   affiliation: string;
   ballots: number;     // ballots in which the panel gave the target any votes
+  totalBallots: number; // all ballots the voter cast within the filter
   net: number;         // Σ delta
   avg: number;         // net / ballots
   z: number | null;    // avg vs. other qualifying voters (σ)
@@ -172,15 +173,17 @@ export function computeLean(data: LeanData, f: LeanFilter): LeanResult {
   };
 
   const byVoter = new Map<string, VoterLean>();
+  const totals = new Map<string, number>();
   for (const b of data.ballots) {
     if (b.year < f.yearFrom || b.year > f.yearTo || !f.awards.includes(b.award)) continue;
+    totals.set(b.voter, (totals.get(b.voter) ?? 0) + 1);
     const expected = expectedFor(`${b.year}|${b.award}`);
     if (expected <= 0) continue;
     const mine = b.entries.filter(matches);
     const actual = mine.reduce((s, e) => s + e.pts, 0);
     let row = byVoter.get(b.voter);
     if (!row) {
-      row = { voter: b.voter, affiliation: data.affiliation[b.voter], ballots: 0, net: 0, avg: 0, z: null, deltas: [] };
+      row = { voter: b.voter, affiliation: data.affiliation[b.voter], ballots: 0, totalBallots: 0, net: 0, avg: 0, z: null, deltas: [] };
       byVoter.set(b.voter, row);
     }
     row.ballots++;
@@ -194,6 +197,7 @@ export function computeLean(data: LeanData, f: LeanFilter): LeanResult {
 
   const rows = [...byVoter.values()].filter(r => r.ballots >= f.minBallots);
   for (const r of rows) {
+    r.totalBallots = totals.get(r.voter) ?? r.ballots;
     r.avg = r.net / r.ballots;
     r.deltas.sort((a, b) => Math.abs(b.delta) - Math.abs(a.delta));
   }

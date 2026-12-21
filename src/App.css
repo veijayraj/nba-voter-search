@@ -1387,3 +1387,5 @@ button {
   .lean-table td:nth-child(3) { display: none; }
   .lean-detail > td { overflow-x: auto; }
 }
+
+.lean-of { color: var(--slate); font-size: 0.85em; }

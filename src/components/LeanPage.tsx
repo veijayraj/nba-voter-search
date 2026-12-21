@@ -181,7 +181,8 @@ export function LeanPage({ onVoterClick }: LeanPageProps) {
                   <th>#</th>
                   <th>Voter</th>
                   <th>Outlet</th>
-                  <th className="lean-sortable" onClick={() => setSort("ballots")}>Ballots{arrow("ballots")}</th>
+                  <th className="lean-sortable" onClick={() => setSort("ballots")}
+                    title="Ballots where the panel gave this team/player any votes, out of all ballots the voter cast in the filter">Ballots{arrow("ballots")}</th>
                   <th className="lean-sortable" onClick={() => setSort("net")}>Net pts{arrow("net")}</th>
                   <th className="lean-sortable" onClick={() => setSort("avg")}>Avg / ballot{arrow("avg")}</th>
                   <th title="Standard deviations from the average voter">σ</th>
@@ -198,7 +199,8 @@ export function LeanPage({ onVoterClick }: LeanPageProps) {
           </div>
           <p className="lean-footnote">
             Points: MVP 5-4-3-2-1; other ranked awards 3-2-1; All-NBA 5/3/1 by team; All-Defensive and All-Rookie 2/1.
-            “Net pts” is the voter's points for {targetLabel} minus the panel average, summed over every ballot in which the
+            “Ballots” counts the ballots where the panel gave {targetLabel} any votes, out of all the voter cast; the rest
+            can't move the score. “Net pts” is the voter's points for {targetLabel} minus the panel average, summed over every ballot in which the
             panel gave {targetLabel} any votes (omissions count as 0). 2023 All-NBA and All-Defensive are excluded because
             that data is flagged incomplete. A few 2015 picks without a team are skipped.
           </p>
@@ -222,7 +224,7 @@ function LeanRow({ r, rank, open, onToggle, onVoterClick }: {
           <span className="voter-link" onClick={e => { e.stopPropagation(); onVoterClick(r.voter); }}>{r.voter}</span>
         </td>
         <td>{r.affiliation}</td>
-        <td>{r.ballots}</td>
+        <td>{r.ballots} <span className="lean-of">of {r.totalBallots}</span></td>
         <td className={tone}>{fmt(r.net)}</td>
         <td className={tone}>{fmt(r.avg)}</td>
         <td className={tone}>{r.z === null ? "–" : fmt(r.z)}</td>
