@@ -28,9 +28,22 @@ export function LeanPage({ onVoterClick }: LeanPageProps) {
   const [awards, setAwards] = useState<string[] | null>(null); // null = all
   const [minBallots, setMinBallots] = useState(3);
   const [showTop, setShowTop] = useState(10); // 0 = all
+  const [shot, setShot] = useState(false);
   const [sortKey, setSortKey] = useState<SortKey>("net");
   const [sortDesc, setSortDesc] = useState(true);
   const [expanded, setExpanded] = useState<string | null>(null);
+
+  // Screenshot view: hide everything except the results card (Esc exits).
+  useEffect(() => {
+    if (!shot) return;
+    document.body.classList.add("lean-shot");
+    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") setShot(false); };
+    window.addEventListener("keydown", onKey);
+    return () => {
+      document.body.classList.remove("lean-shot");
+      window.removeEventListener("keydown", onKey);
+    };
+  }, [shot]);
 
   useEffect(() => {
     loadLeanData().then(d => {
@@ -84,7 +97,7 @@ export function LeanPage({ onVoterClick }: LeanPageProps) {
 
   return (
     <div>
-      <div style={{ marginBottom: "var(--spacing-2xl)" }}>
+      <div className="lean-noshot" style={{ marginBottom: "var(--spacing-2xl)" }}>
         <h1>Team &amp; Player Lean</h1>
         <p style={{ color: "var(--text-secondary)", marginBottom: "var(--spacing-xs)" }}>
           See which voters rank a team or player higher or lower than the rest of the panel
@@ -95,7 +108,7 @@ export function LeanPage({ onVoterClick }: LeanPageProps) {
         </p>
       </div>
 
-      <div className="filters">
+      <div className="filters lean-noshot">
         <div className="filter-group">
           <label className="filter-label" htmlFor="lean-kind">Look at</label>
           <select id="lean-kind" value={kind} onChange={e => { setKind(e.target.value as "team" | "player"); setExpanded(null); }}>
@@ -168,13 +181,17 @@ export function LeanPage({ onVoterClick }: LeanPageProps) {
         </div>
       </div>
 
-      <div className="lean-awards">
+      <div className="lean-awards lean-noshot">
         {awardOptions.map(a => (
           <button key={a} className={`lean-chip${activeAwards.includes(a) ? " active" : ""}`} onClick={() => toggleAward(a)}>
             {a}
           </button>
         ))}
       </div>
+
+      {result && rows.length > 0 && (
+        <button className="lean-shot-btn lean-noshot" onClick={() => setShot(true)}>Screenshot view</button>
+      )}
 
       {error ? (
         <div className="lean-empty">Unable to load data. Please try again.</div>
@@ -216,7 +233,8 @@ export function LeanPage({ onVoterClick }: LeanPageProps) {
             Net pts: points a voter gave {targetLabel} minus the panel average, summed over ballots · veijayraj.github.io/nba-voter-search
           </p>
           </div>
-          <p className="lean-footnote">
+          {shot && <p className="lean-shot-hint">Press Esc to exit screenshot view</p>}
+          <p className="lean-footnote lean-noshot">
             Points: MVP 5-4-3-2-1; other ranked awards 3-2-1; All-NBA 5/3/1 by team; All-Defensive and All-Rookie 2/1.
             “Ballots” counts the ballots where the panel gave {targetLabel} any votes, out of all the voter cast; the rest
             can't move the score. “Net pts” is the voter's points for {targetLabel} minus the panel average, summed over every ballot in which the
