@@ -27,6 +27,7 @@ export function LeanPage({ onVoterClick }: LeanPageProps) {
   const [yearTo, setYearTo] = useState("");
   const [awards, setAwards] = useState<string[] | null>(null); // null = all
   const [minBallots, setMinBallots] = useState(3);
+  const [showTop, setShowTop] = useState(10); // 0 = all
   const [sortKey, setSortKey] = useState<SortKey>("avg");
   const [sortDesc, setSortDesc] = useState(true);
   const [expanded, setExpanded] = useState<string | null>(null);
@@ -65,6 +66,8 @@ export function LeanPage({ onVoterClick }: LeanPageProps) {
     const sorted = [...result.rows].sort((a, b) => a[sortKey] - b[sortKey]);
     return sortDesc ? sorted.reverse() : sorted;
   }, [result, sortKey, sortDesc]);
+
+  const shown = showTop ? rows.slice(0, showTop) : rows;
 
   const toggleAward = (a: string) => {
     const next = activeAwards.includes(a) ? activeAwards.filter(x => x !== a) : [...activeAwards, a];
@@ -152,6 +155,16 @@ export function LeanPage({ onVoterClick }: LeanPageProps) {
           <input id="lean-min" type="number" min={1} max={100} value={minBallots}
             onChange={e => setMinBallots(Math.max(1, Number(e.target.value) || 1))} />
         </div>
+
+        <div className="filter-group">
+          <label className="filter-label" htmlFor="lean-show">Show</label>
+          <select id="lean-show" value={showTop} onChange={e => setShowTop(Number(e.target.value))}>
+            <option value={10}>Top 10</option>
+            <option value={25}>Top 25</option>
+            <option value={50}>Top 50</option>
+            <option value={0}>All voters</option>
+          </select>
+        </div>
       </div>
 
       <div className="lean-awards">
@@ -170,6 +183,11 @@ export function LeanPage({ onVoterClick }: LeanPageProps) {
         <div className="lean-empty">Pick a player to see which voters favor or criticize them.</div>
       ) : result && rows.length > 0 ? (
         <>
+          <div className="lean-card">
+          <h2 className="lean-card-title">
+            Lean towards {kind === "team" ? "the " : ""}{targetLabel} {yearFrom === yearTo ? `in ${yearFrom}` : `between ${yearFrom} and ${yearTo}`}
+          </h2>
+          {awards && <p className="lean-card-sub">{activeAwards.join(", ")} only</p>}
           <div className="vote-table-wrapper">
             <table className="vote-table lean-table">
               <thead>
@@ -185,13 +203,17 @@ export function LeanPage({ onVoterClick }: LeanPageProps) {
                 </tr>
               </thead>
               <tbody>
-                {rows.map((r, i) => (
+                {shown.map((r, i) => (
                   <LeanRow key={r.voter} r={r} rank={i + 1} open={expanded === r.voter}
                     onToggle={() => setExpanded(expanded === r.voter ? null : r.voter)}
                     onVoterClick={onVoterClick} />
                 ))}
               </tbody>
             </table>
+          </div>
+          <p className="lean-card-foot">
+            Net pts: points a voter gave {targetLabel} minus the panel average, summed over ballots · veijayraj.github.io/nba-voter-search
+          </p>
           </div>
           <p className="lean-footnote">
             Points: MVP 5-4-3-2-1; other ranked awards 3-2-1; All-NBA 5/3/1 by team; All-Defensive and All-Rookie 2/1.
