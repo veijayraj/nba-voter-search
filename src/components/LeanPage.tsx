@@ -159,6 +159,7 @@ export function LeanPage({ onVoterClick }: LeanPageProps) {
         <div className="filter-group">
           <label className="filter-label" htmlFor="lean-show">Show</label>
           <select id="lean-show" value={showTop} onChange={e => setShowTop(Number(e.target.value))}>
+            <option value={5}>Top 5</option>
             <option value={10}>Top 10</option>
             <option value={25}>Top 25</option>
             <option value={50}>Top 50</option>
@@ -194,10 +195,10 @@ export function LeanPage({ onVoterClick }: LeanPageProps) {
                 <tr>
                   <th>#</th>
                   <th>Voter</th>
-                  <th>Outlet</th>
+                  <th className="lean-sortable" onClick={() => setSort("net")}>Net pts{arrow("net")}</th>
                   <th className="lean-sortable" onClick={() => setSort("ballots")}
                     title="Ballots where the panel gave this team/player any votes, out of all ballots the voter cast in the filter">Ballots{arrow("ballots")}</th>
-                  <th className="lean-sortable" onClick={() => setSort("net")}>Net pts{arrow("net")}</th>
+                  <th>Outlet</th>
                   <th title="Hover a row's cell to see the votes that moved the score most">Top votes</th>
                 </tr>
               </thead>
@@ -245,9 +246,9 @@ function LeanRow({ r, rank, targetLabel, up, open, onToggle, onVoterClick }: {
         <td>
           <span className="voter-link" onClick={e => { e.stopPropagation(); onVoterClick(r.voter); }}>{r.voter}</span>
         </td>
-        <td>{r.affiliation}</td>
-        <td>{r.ballots} <span className="lean-of">of {r.totalBallots}</span></td>
         <td className={tone}>{fmt(r.net)}</td>
+        <td>{r.ballots} <span className="lean-of">of {r.totalBallots}</span></td>
+        <td>{r.affiliation}</td>
         <td className="lean-hover-cell" tabIndex={0} onClick={e => e.stopPropagation()}>
           <span className="lean-hover-trigger">View</span>
           <div className={`lean-popup${up ? " up" : ""}`}>

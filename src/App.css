@@ -1383,8 +1383,8 @@ button {
 }
 
 @media (max-width: 768px) {
-  .lean-table th:nth-child(3),
-  .lean-table td:nth-child(3) { display: none; }
+  .lean-table th:nth-child(5),
+  .lean-table td:nth-child(5) { display: none; }
   .lean-detail > td { overflow-x: auto; }
 }
 
