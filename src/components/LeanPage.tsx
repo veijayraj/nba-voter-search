@@ -5,7 +5,7 @@ import {
 } from "../utils/lean";
 import { AWARDS } from "../utils/constants";
 
-type SortKey = "avg" | "net" | "ballots";
+type SortKey = "net" | "ballots";
 
 interface LeanPageProps {
   onVoterClick: (voter: string) => void;
@@ -28,7 +28,7 @@ export function LeanPage({ onVoterClick }: LeanPageProps) {
   const [awards, setAwards] = useState<string[] | null>(null); // null = all
   const [minBallots, setMinBallots] = useState(3);
   const [showTop, setShowTop] = useState(10); // 0 = all
-  const [sortKey, setSortKey] = useState<SortKey>("avg");
+  const [sortKey, setSortKey] = useState<SortKey>("net");
   const [sortDesc, setSortDesc] = useState(true);
   const [expanded, setExpanded] = useState<string | null>(null);
 
@@ -198,13 +198,13 @@ export function LeanPage({ onVoterClick }: LeanPageProps) {
                   <th className="lean-sortable" onClick={() => setSort("ballots")}
                     title="Ballots where the panel gave this team/player any votes, out of all ballots the voter cast in the filter">Ballots{arrow("ballots")}</th>
                   <th className="lean-sortable" onClick={() => setSort("net")}>Net pts{arrow("net")}</th>
-                  <th className="lean-sortable" onClick={() => setSort("avg")}>Avg / ballot{arrow("avg")}</th>
-                  <th title="Standard deviations from the average voter">σ</th>
+                  <th title="Hover a row's cell to see the votes that moved the score most">Top votes</th>
                 </tr>
               </thead>
               <tbody>
                 {shown.map((r, i) => (
-                  <LeanRow key={r.voter} r={r} rank={i + 1} open={expanded === r.voter}
+                  <LeanRow key={r.voter} r={r} rank={i + 1} targetLabel={targetLabel} up={shown.length > 4 && i >= shown.length - 2}
+                    open={expanded === r.voter}
                     onToggle={() => setExpanded(expanded === r.voter ? null : r.voter)}
                     onVoterClick={onVoterClick} />
                 ))}
@@ -230,10 +230,14 @@ export function LeanPage({ onVoterClick }: LeanPageProps) {
   );
 }
 
-function LeanRow({ r, rank, open, onToggle, onVoterClick }: {
-  r: VoterLean; rank: number; open: boolean; onToggle: () => void; onVoterClick: (v: string) => void;
+function LeanRow({ r, rank, targetLabel, up, open, onToggle, onVoterClick }: {
+  r: VoterLean; rank: number; targetLabel: string; up: boolean; open: boolean;
+  onToggle: () => void; onVoterClick: (v: string) => void;
 }) {
-  const tone = r.avg > 0.05 ? "lean-pos" : r.avg < -0.05 ? "lean-neg" : "";
+  const tone = r.net > 0.05 ? "lean-pos" : r.net < -0.05 ? "lean-neg" : "";
+  // The two ballots that moved this voter's score most in the direction they lean.
+  const dir = r.net >= 0 ? 1 : -1;
+  const top = r.deltas.filter(d => d.delta * dir > 0.005).slice(0, 2);
   return (
     <>
       <tr className="lean-row" onClick={onToggle}>
@@ -244,12 +248,28 @@ function LeanRow({ r, rank, open, onToggle, onVoterClick }: {
         <td>{r.affiliation}</td>
         <td>{r.ballots} <span className="lean-of">of {r.totalBallots}</span></td>
         <td className={tone}>{fmt(r.net)}</td>
-        <td className={tone}>{fmt(r.avg)}</td>
-        <td className={tone}>{r.z === null ? "–" : fmt(r.z)}</td>
+        <td className="lean-hover-cell" tabIndex={0} onClick={e => e.stopPropagation()}>
+          <span className="lean-hover-trigger">View</span>
+          <div className={`lean-popup${up ? " up" : ""}`}>
+            <div className="lean-popup-title">
+              Biggest votes {dir > 0 ? "for" : "against"} {targetLabel}
+            </div>
+            {top.length === 0 && <div>No standout votes</div>}
+            {top.map(d => (
+              <div key={`${d.year}${d.award}`} className="lean-popup-item">
+                <strong>{d.year} {d.award}</strong>
+                <div>{d.picks.length ? d.picks.map(p => `${p.player} (${slotLabel(d.award, p.slot)})`).join(", ") : "Not listed"}</div>
+                <div className="lean-popup-math">
+                  {d.actual} pts vs {d.expected.toFixed(2)} panel avg ({fmt(d.delta)})
+                </div>
+              </div>
+            ))}
+          </div>
+        </td>
       </tr>
       {open && (
         <tr className="lean-detail">
-          <td colSpan={7}>
+          <td colSpan={6}>
             <table className="lean-subtable">
               <thead>
                 <tr><th>Season</th><th>Award</th><th>Their picks</th><th>Their pts</th><th>Panel avg</th><th>Diff</th></tr>
