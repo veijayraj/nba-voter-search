@@ -4,11 +4,12 @@ import { VoteTable } from "./components/VoteTable";
 import { VoterProfile } from "./components/VoterProfile";
 import { PlayerProfile } from "./components/PlayerProfile";
 import { AnalyticsPage } from "./components/AnalyticsPage";
+import { LeanPage } from "./components/LeanPage";
 import { fetchAwardData } from "./utils/api";
 import type { AwardData } from "./types";
 import "./App.css";
 
-type Tab = "search" | "voters" | "players" | "analytics";
+type Tab = "search" | "voters" | "players" | "lean" | "analytics";
 
 // Strip diacritics so "jokic" matches "Jokić", "doncic" matches "Dončić", etc.
 const stripAccents = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "");
@@ -45,6 +46,7 @@ const TAB_LABELS: Record<Tab, string> = {
   search: "Search",
   voters: "Voters",
   players: "Players",
+  lean: "Lean",
   analytics: "Analytics",
 };
 
@@ -364,6 +366,7 @@ function App() {
 
         {tab === "voters" && renderVotersTab()}
         {tab === "players" && renderPlayersTab()}
+        {tab === "lean" && <LeanPage onVoterClick={handleVoterClick} />}
         {tab === "analytics" && <AnalyticsPage />}
       </div>
     </div>
