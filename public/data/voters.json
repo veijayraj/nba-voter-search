@@ -2339,8 +2339,7 @@
       "ESPN",
       "The Athletic",
       "Bay Area News Group",
-      "The Oklahoman",
-      "Oklahoman"
+      "The Oklahoman"
     ],
     "votes": [
       {
@@ -8432,8 +8431,7 @@
   "Bill Reiter": {
     "affiliations": [
       "CBSSports.com",
-      "Foxsports.com",
-      "CBSSports.com Jackson"
+      "Foxsports.com"
     ],
     "votes": [
       {
@@ -23482,7 +23480,6 @@
   },
   "Charles Gardner": {
     "affiliations": [
-      "Milwaukee Journal-Sentinel",
       "Milwaukee Journal Sentinel"
     ],
     "votes": [
@@ -37335,7 +37332,7 @@
   },
   "Darnell Mayberry": {
     "affiliations": [
-      "Oklahoman"
+      "The Oklahoman"
     ],
     "votes": [
       {
@@ -37651,7 +37648,6 @@
   "Dave McMenamin": {
     "affiliations": [
       "ESPN.com",
-      "ESPN Jackson",
       "ESPN"
     ],
     "votes": [
@@ -45580,7 +45576,6 @@
   "Doris Burke": {
     "affiliations": [
       "ABC/ESPN",
-      "ESPN Jackson",
       "ESPN"
     ],
     "votes": [
@@ -48570,7 +48565,6 @@
   },
   "Doug Smith": {
     "affiliations": [
-      "Toronto Star",
       "The Toronto Star"
     ],
     "votes": [
@@ -53425,8 +53419,7 @@
   },
   "Eric Hasseltine": {
     "affiliations": [
-      "92.9 FM ESPN/680 AM ESPN",
-      "92.9 FM ESPN/680 AM"
+      "92.9 FM ESPN/680 AM ESPN"
     ],
     "votes": [
       {
@@ -64149,8 +64142,7 @@
   },
   "Gary Washburn": {
     "affiliations": [
-      "Boston Globe",
-      "Boston Globe Jackson"
+      "Boston Globe"
     ],
     "votes": [
       {
@@ -77583,7 +77575,6 @@
   },
   "Jason Jones": {
     "affiliations": [
-      "The Athletic Jackson",
       "The Athletic",
       "Sacramento Bee"
     ],
@@ -80883,8 +80874,6 @@
   },
   "Jeff McDonald": {
     "affiliations": [
-      "San Antonio Express-N",
-      "San Antonio Express-News",
       "San Antonio Express-News"
     ],
     "votes": [
@@ -85282,7 +85271,6 @@
   "Jeff Zillgitt": {
     "affiliations": [
       "NBA.com",
-      "USA Today Jackson",
       "USA Today"
     ],
     "votes": [
@@ -89322,7 +89310,6 @@
   },
   "Jerry Zgoda": {
     "affiliations": [
-      "Minneapolis Star-Tribune",
       "Minneapolis Star Tribune"
     ],
     "votes": [
@@ -95188,7 +95175,7 @@
   },
   "John Reid": {
     "affiliations": [
-      "New Orleans Times Picayune"
+      "New Orleans Times-Picayune"
     ],
     "votes": [
       {
@@ -98502,9 +98489,7 @@
     "affiliations": [
       "formerly with Philadelphia Inquirer",
       "Philadelphia Inquirer and Daily News",
-      "Philadelphia Inquirer Jackson",
-      "Philadelphia Inquirer",
-      "Philadelphia Inqurier and Daily News"
+      "Philadelphia Inquirer"
     ],
     "votes": [
       {
@@ -118986,7 +118971,6 @@
   "Michael Wilbon": {
     "affiliations": [
       "ABC/ESPN",
-      "ESPN Jackson",
       "ESPN"
     ],
     "votes": [
@@ -127648,7 +127632,6 @@
   },
   "Paul Coro": {
     "affiliations": [
-      "The Arizona Republic",
       "Arizona Republic"
     ],
     "votes": [
@@ -130178,7 +130161,6 @@
   "Ramona Shelburne": {
     "affiliations": [
       "ESPN.com",
-      "ESPN Jackson",
       "ESPN"
     ],
     "votes": [
@@ -139508,8 +139490,7 @@
   },
   "Ron Tillery": {
     "affiliations": [
-      "Memphis Commercial Appeal",
-      "Memphis Commercial-Appeal"
+      "Memphis Commercial Appeal"
     ],
     "votes": [
       {
@@ -142236,7 +142217,6 @@
   },
   "Sam Amick": {
     "affiliations": [
-      "The Athletic Jackson",
       "The Athletic",
       "USA Today"
     ],
@@ -150997,6 +150977,335 @@
             "playerTeam": "BOS"
           }
         ]
+      },
+      {
+        "year": "2019",
+        "award": "6MOY",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "Lou Williams",
+            "playerTeam": "LAC"
+          },
+          {
+            "place": "2nd",
+            "player": "Terrence Ross",
+            "playerTeam": "ORL"
+          },
+          {
+            "place": "3rd",
+            "player": "Domantas Sabonis",
+            "playerTeam": "IND"
+          }
+        ]
+      },
+      {
+        "year": "2019",
+        "award": "All-Defensive",
+        "picks": [
+          {
+            "allNbaTeam": "1st",
+            "player": "Giannis Antetokounmpo",
+            "playerTeam": "MIL"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Paul George",
+            "playerTeam": "OKC"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Joel Embiid",
+            "playerTeam": "PHI"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Marcus Smart",
+            "playerTeam": "BOS"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Patrick Beverley",
+            "playerTeam": "LAC"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Myles Turner",
+            "playerTeam": "IND"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Kawhi Leonard",
+            "playerTeam": "TOR"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Rudy Gobert",
+            "playerTeam": "UTA"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Jrue Holiday",
+            "playerTeam": "NOP"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Eric Bledsoe",
+            "playerTeam": "MIL"
+          }
+        ]
+      },
+      {
+        "year": "2019",
+        "award": "All-NBA",
+        "picks": [
+          {
+            "allNbaTeam": "1st",
+            "player": "Giannis Antetokounmpo",
+            "playerTeam": "MIL"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Paul George",
+            "playerTeam": "OKC"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Joel Embiid",
+            "playerTeam": "PHI"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Stephen Curry",
+            "playerTeam": "GSW"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "James Harden",
+            "playerTeam": "HOU"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Kawhi Leonard",
+            "playerTeam": "TOR"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Kevin Durant",
+            "playerTeam": "GSW"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Nikola Joki\u0107",
+            "playerTeam": "DEN"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Russell Westbrook",
+            "playerTeam": "OKC"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Kyrie Irving",
+            "playerTeam": "BOS"
+          },
+          {
+            "allNbaTeam": "3rd",
+            "player": "LeBron James",
+            "playerTeam": "LAL"
+          },
+          {
+            "allNbaTeam": "3rd",
+            "player": "Ben Simmons",
+            "playerTeam": "PHI"
+          },
+          {
+            "allNbaTeam": "3rd",
+            "player": "Karl-Anthony Towns",
+            "playerTeam": "MIN"
+          },
+          {
+            "allNbaTeam": "3rd",
+            "player": "Damian Lillard",
+            "playerTeam": "POR"
+          },
+          {
+            "allNbaTeam": "3rd",
+            "player": "Donovan Mitchell",
+            "playerTeam": "UTA"
+          }
+        ]
+      },
+      {
+        "year": "2019",
+        "award": "All-Rookie",
+        "picks": [
+          {
+            "allNbaTeam": "1st",
+            "player": "Trae Young",
+            "playerTeam": "ATL"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Luka Don\u010di\u0107",
+            "playerTeam": "DAL"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Collin Sexton",
+            "playerTeam": "CLE"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Marvin Bagley III",
+            "playerTeam": "SAC"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Deandre Ayton",
+            "playerTeam": "PHX"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Kevin Huerter",
+            "playerTeam": "ATL"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Mitchell Robinson",
+            "playerTeam": "NYK"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Shai Gilgeous-Alexander",
+            "playerTeam": "LAC"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Landry Shamet",
+            "playerTeam": "LAC"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Jaren Jackson Jr.",
+            "playerTeam": "MEM"
+          }
+        ]
+      },
+      {
+        "year": "2019",
+        "award": "COY",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "Doc Rivers",
+            "playerTeam": "LAC"
+          },
+          {
+            "place": "2nd",
+            "player": "Mike Malone",
+            "playerTeam": "DEN"
+          },
+          {
+            "place": "3rd",
+            "player": "Nate McMillan",
+            "playerTeam": "IND"
+          }
+        ]
+      },
+      {
+        "year": "2019",
+        "award": "DPOY",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "Giannis Antetokounmpo",
+            "playerTeam": "MIL"
+          },
+          {
+            "place": "2nd",
+            "player": "Joel Embiid",
+            "playerTeam": "PHI"
+          },
+          {
+            "place": "3rd",
+            "player": "Paul George",
+            "playerTeam": "OKC"
+          }
+        ]
+      },
+      {
+        "year": "2019",
+        "award": "MIP",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "Pascal Siakam",
+            "playerTeam": "TOR"
+          },
+          {
+            "place": "2nd",
+            "player": "Buddy Hield",
+            "playerTeam": "SAC"
+          },
+          {
+            "place": "3rd",
+            "player": "D'Angelo Russell",
+            "playerTeam": "BKN"
+          }
+        ]
+      },
+      {
+        "year": "2019",
+        "award": "MVP",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "Giannis Antetokounmpo",
+            "playerTeam": "MIL"
+          },
+          {
+            "place": "2nd",
+            "player": "James Harden",
+            "playerTeam": "HOU"
+          },
+          {
+            "place": "3rd",
+            "player": "Nikola Joki\u0107",
+            "playerTeam": "DEN"
+          },
+          {
+            "place": "4th",
+            "player": "Stephen Curry",
+            "playerTeam": "GSW"
+          },
+          {
+            "place": "5th",
+            "player": "Paul George",
+            "playerTeam": "OKC"
+          }
+        ]
+      },
+      {
+        "year": "2019",
+        "award": "ROY",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "Trae Young",
+            "playerTeam": "ATL"
+          },
+          {
+            "place": "2nd",
+            "player": "Luka Don\u010di\u0107",
+            "playerTeam": "DAL"
+          },
+          {
+            "place": "3rd",
+            "player": "Collin Sexton",
+            "playerTeam": "CLE"
+          }
+        ]
       }
     ]
   },
@@ -153241,7 +153550,6 @@
   },
   "Steve Aschburner": {
     "affiliations": [
-      "NBA.com Jackson",
       "NBA.com"
     ],
     "votes": [
@@ -159097,9 +159405,8 @@
   },
   "Tim Bontemps": {
     "affiliations": [
-      "ESPN Jackson",
-      "New York Post",
-      "ESPN"
+      "ESPN",
+      "New York Post"
     ],
     "votes": [
       {
@@ -182052,7 +182359,6 @@
   },
   "Stefan Bondy": {
     "affiliations": [
-      "New York Daily News Jackson",
       "New York Daily News"
     ],
     "votes": [
@@ -184025,7 +184331,6 @@
   },
   "Joe Cowley": {
     "affiliations": [
-      "Chicago Sun-Times",
       "Chicago Sun-Times"
     ],
     "votes": [
@@ -187248,8 +187553,7 @@
   },
   "Adam Himmelsbach": {
     "affiliations": [
-      "Boston Globe",
-      "Boston Globe Jackson"
+      "Boston Globe"
     ],
     "votes": [
       {
@@ -195684,342 +195988,6 @@
             "place": "3rd",
             "player": "Nikola Joki\u0107",
             "playerTeam": "DEN"
-          }
-        ]
-      }
-    ]
-  },
-  "John Krawczynski": {
-    "affiliations": [
-      "Associated Press"
-    ],
-    "votes": [
-      {
-        "year": "2016",
-        "award": "6MOY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "Andre Iguodala",
-            "playerTeam": "GSW"
-          },
-          {
-            "place": "2nd",
-            "player": "Jamal Crawford",
-            "playerTeam": "LAC"
-          },
-          {
-            "place": "3rd",
-            "player": "Tristan Thompson",
-            "playerTeam": "CLE"
-          }
-        ]
-      },
-      {
-        "year": "2016",
-        "award": "All-Defensive",
-        "picks": [
-          {
-            "allNbaTeam": "1st",
-            "player": "Kawhi Leonard",
-            "playerTeam": "SAS"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Draymond Green",
-            "playerTeam": "GSW"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "DeAndre Jordan",
-            "playerTeam": "LAC"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Chris Paul",
-            "playerTeam": "LAC"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Jimmy Butler",
-            "playerTeam": "CHI"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Paul George",
-            "playerTeam": "IND"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Paul Millsap",
-            "playerTeam": "ATL"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Rudy Gobert",
-            "playerTeam": "UTA"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Ricky Rubio",
-            "playerTeam": "MIN"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Avery Bradley",
-            "playerTeam": "BOS"
-          }
-        ]
-      },
-      {
-        "year": "2016",
-        "award": "All-NBA",
-        "picks": [
-          {
-            "allNbaTeam": "1st",
-            "player": "Kawhi Leonard",
-            "playerTeam": "SAS"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "LeBron James",
-            "playerTeam": "CLE"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "DeMarcus Cousins",
-            "playerTeam": "SAC"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Stephen Curry",
-            "playerTeam": "GSW"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Russell Westbrook",
-            "playerTeam": "OKC"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Kevin Durant",
-            "playerTeam": "OKC"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Draymond Green",
-            "playerTeam": "GSW"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "DeAndre Jordan",
-            "playerTeam": "LAC"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Chris Paul",
-            "playerTeam": "LAC"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Kyle Lowry",
-            "playerTeam": "TOR"
-          },
-          {
-            "allNbaTeam": "3rd",
-            "player": "Paul George",
-            "playerTeam": "IND"
-          },
-          {
-            "allNbaTeam": "3rd",
-            "player": "Paul Millsap",
-            "playerTeam": "ATL"
-          },
-          {
-            "allNbaTeam": "3rd",
-            "player": "Karl-Anthony Towns",
-            "playerTeam": "MIN"
-          },
-          {
-            "allNbaTeam": "3rd",
-            "player": "Damian Lillard",
-            "playerTeam": "POR"
-          },
-          {
-            "allNbaTeam": "3rd",
-            "player": "Klay Thompson",
-            "playerTeam": "GSW"
-          }
-        ]
-      },
-      {
-        "year": "2016",
-        "award": "All-Rookie",
-        "picks": [
-          {
-            "allNbaTeam": "1st",
-            "player": "Karl-Anthony Towns",
-            "playerTeam": "MIN"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Devin Booker",
-            "playerTeam": "PHX"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Kristaps Porzingis",
-            "playerTeam": "NYK"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Nikola Joki\u0107",
-            "playerTeam": "DEN"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Justise Winslow",
-            "playerTeam": "MIA"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Jahlil Okafor",
-            "playerTeam": "PHI"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Myles Turner",
-            "playerTeam": "IND"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Trey Lyles",
-            "playerTeam": "UTA"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "D'Angelo Russell",
-            "playerTeam": "LAL"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Willie Cauley-Stein",
-            "playerTeam": "SAC"
-          }
-        ]
-      },
-      {
-        "year": "2016",
-        "award": "COY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "David Joerger",
-            "playerTeam": "MEM*"
-          },
-          {
-            "place": "2nd",
-            "player": "Terry Stotts",
-            "playerTeam": "POR*"
-          },
-          {
-            "place": "3rd",
-            "player": "Gregg Popovich",
-            "playerTeam": "SA*"
-          }
-        ]
-      },
-      {
-        "year": "2016",
-        "award": "DPOY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "Kawhi Leonard",
-            "playerTeam": "SAS"
-          },
-          {
-            "place": "2nd",
-            "player": "Draymond Green",
-            "playerTeam": "GSW"
-          },
-          {
-            "place": "3rd",
-            "player": "Paul Millsap",
-            "playerTeam": "ATL"
-          }
-        ]
-      },
-      {
-        "year": "2016",
-        "award": "MIP",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "Giannis Antetokounmpo",
-            "playerTeam": "MIL"
-          },
-          {
-            "place": "2nd",
-            "player": "CJ McCollum",
-            "playerTeam": "POR"
-          },
-          {
-            "place": "3rd",
-            "player": "Kemba Walker",
-            "playerTeam": "CHA"
-          }
-        ]
-      },
-      {
-        "year": "2016",
-        "award": "MVP",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "Stephen Curry",
-            "playerTeam": "GSW"
-          },
-          {
-            "place": "2nd",
-            "player": "Kawhi Leonard",
-            "playerTeam": "SAS"
-          },
-          {
-            "place": "3rd",
-            "player": "LeBron James",
-            "playerTeam": "CLE"
-          },
-          {
-            "place": "4th",
-            "player": "Kevin Durant",
-            "playerTeam": "OKC"
-          },
-          {
-            "place": "5th",
-            "player": "Russell Westbrook",
-            "playerTeam": "OKC"
-          }
-        ]
-      },
-      {
-        "year": "2016",
-        "award": "ROY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "Karl-Anthony Towns",
-            "playerTeam": "MIN"
-          },
-          {
-            "place": "2nd",
-            "player": "Kristaps Porzingis",
-            "playerTeam": "NYK"
-          },
-          {
-            "place": "3rd",
-            "player": "Justise Winslow",
-            "playerTeam": "MIA"
           }
         ]
       }
@@ -207920,8 +207888,8 @@
       "Yahoo!",
       "ESPN",
       "CSNChicago.com",
-      "Yahoo! Sports Jackson",
-      "Yahoo! Sports"
+      "Yahoo! Sports",
+      "NBC Sports Chicago"
     ],
     "votes": [
       {
@@ -208348,6 +208316,335 @@
             "place": "3rd",
             "player": "Joel Embiid",
             "playerTeam": "PHI"
+          }
+        ]
+      },
+      {
+        "year": "2018",
+        "award": "6MOY",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "Lou Williams",
+            "playerTeam": "LAC"
+          },
+          {
+            "place": "2nd",
+            "player": "Eric Gordon",
+            "playerTeam": "HOU"
+          },
+          {
+            "place": "3rd",
+            "player": "Tomas Satoransky",
+            "playerTeam": "WAS"
+          }
+        ]
+      },
+      {
+        "year": "2018",
+        "award": "All-Defensive",
+        "picks": [
+          {
+            "allNbaTeam": "1st",
+            "player": "Paul George",
+            "playerTeam": "OKC"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Anthony Davis",
+            "playerTeam": "NOP"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Rudy Gobert",
+            "playerTeam": "UTA"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Victor Oladipo",
+            "playerTeam": "IND"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Chris Paul",
+            "playerTeam": "HOU"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Al Horford",
+            "playerTeam": "BOS"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Draymond Green",
+            "playerTeam": "GSW"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Joel Embiid",
+            "playerTeam": "PHI"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Jimmy Butler",
+            "playerTeam": "MIN"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Jrue Holiday",
+            "playerTeam": "NOP"
+          }
+        ]
+      },
+      {
+        "year": "2018",
+        "award": "All-NBA",
+        "picks": [
+          {
+            "allNbaTeam": "1st",
+            "player": "LeBron James",
+            "playerTeam": "CLE"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Giannis Antetokounmpo",
+            "playerTeam": "MIL"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Anthony Davis",
+            "playerTeam": "NOP"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Damian Lillard",
+            "playerTeam": "POR"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "James Harden",
+            "playerTeam": "HOU"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Kevin Durant",
+            "playerTeam": "GSW"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "LaMarcus Aldridge",
+            "playerTeam": "SAS"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Joel Embiid",
+            "playerTeam": "PHI"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Victor Oladipo",
+            "playerTeam": "IND"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Russell Westbrook",
+            "playerTeam": "OKC"
+          },
+          {
+            "allNbaTeam": "3rd",
+            "player": "Jimmy Butler",
+            "playerTeam": "MIN"
+          },
+          {
+            "allNbaTeam": "3rd",
+            "player": "Al Horford",
+            "playerTeam": "BOS"
+          },
+          {
+            "allNbaTeam": "3rd",
+            "player": "Nikola Joki\u0107",
+            "playerTeam": "DEN"
+          },
+          {
+            "allNbaTeam": "3rd",
+            "player": "DeMar DeRozan",
+            "playerTeam": "TOR"
+          },
+          {
+            "allNbaTeam": "3rd",
+            "player": "Stephen Curry",
+            "playerTeam": "GSW"
+          }
+        ]
+      },
+      {
+        "year": "2018",
+        "award": "All-Rookie",
+        "picks": [
+          {
+            "allNbaTeam": "1st",
+            "player": "Ben Simmons",
+            "playerTeam": "PHI"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Donovan Mitchell",
+            "playerTeam": "UTA"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Jayson Tatum",
+            "playerTeam": "BOS"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Lauri Markkanen",
+            "playerTeam": "CHI"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Kyle Kuzma",
+            "playerTeam": "LAL"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Josh Jackson",
+            "playerTeam": "PHX"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Dennis Smith Jr.",
+            "playerTeam": "DAL"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Lonzo Ball",
+            "playerTeam": "LAL"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "De'Aaron Fox",
+            "playerTeam": "SAC"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "John Collins",
+            "playerTeam": "ATL"
+          }
+        ]
+      },
+      {
+        "year": "2018",
+        "award": "COY",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "Nate McMillan",
+            "playerTeam": "IND"
+          },
+          {
+            "place": "2nd",
+            "player": "Quin Snyder",
+            "playerTeam": "UTA"
+          },
+          {
+            "place": "3rd",
+            "player": "Dwane Casey",
+            "playerTeam": "TOR"
+          }
+        ]
+      },
+      {
+        "year": "2018",
+        "award": "DPOY",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "Rudy Gobert",
+            "playerTeam": "UTA"
+          },
+          {
+            "place": "2nd",
+            "player": "Anthony Davis",
+            "playerTeam": "NOP"
+          },
+          {
+            "place": "3rd",
+            "player": "Joel Embiid",
+            "playerTeam": "PHI"
+          }
+        ]
+      },
+      {
+        "year": "2018",
+        "award": "MIP",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "Victor Oladipo",
+            "playerTeam": "IND"
+          },
+          {
+            "place": "2nd",
+            "player": "Andre Drummond",
+            "playerTeam": "DET"
+          },
+          {
+            "place": "3rd",
+            "player": "Spencer Dinwiddie",
+            "playerTeam": "BKN"
+          }
+        ]
+      },
+      {
+        "year": "2018",
+        "award": "MVP",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "James Harden",
+            "playerTeam": "HOU"
+          },
+          {
+            "place": "2nd",
+            "player": "Anthony Davis",
+            "playerTeam": "NOP"
+          },
+          {
+            "place": "3rd",
+            "player": "LeBron James",
+            "playerTeam": "CLE"
+          },
+          {
+            "place": "4th",
+            "player": "Giannis Antetokounmpo",
+            "playerTeam": "MIL"
+          },
+          {
+            "place": "5th",
+            "player": "Damian Lillard",
+            "playerTeam": "POR"
+          }
+        ]
+      },
+      {
+        "year": "2018",
+        "award": "ROY",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "Ben Simmons",
+            "playerTeam": "PHI"
+          },
+          {
+            "place": "2nd",
+            "player": "Donovan Mitchell",
+            "playerTeam": "UTA"
+          },
+          {
+            "place": "3rd",
+            "player": "Jayson Tatum",
+            "playerTeam": "BOS"
           }
         ]
       },
@@ -212730,8 +213027,6 @@
   },
   "Antoni Daimiel": {
     "affiliations": [
-      "Moviestar+",
-      "Movistar+ Jackson",
       "Movistar+"
     ],
     "votes": [
@@ -218152,10 +218447,7 @@
   },
   "Davide Chinellato": {
     "affiliations": [
-      "LaGazetta Dello Sport",
-      "La Gazzetta dello Sport",
-      "La Gazzetta Dello Sport",
-      "La Gazetta dello Sport"
+      "La Gazzetta dello Sport"
     ],
     "votes": [
       {
@@ -228540,7 +228832,7 @@
   },
   "Jacques Monclar": {
     "affiliations": [
-      "BEIN Sport"
+      "beIN Sports"
     ],
     "votes": [
       {
@@ -228877,7 +229169,6 @@
   "Jalen Rose": {
     "affiliations": [
       "ABC/ESPN",
-      "ESPN Jackson",
       "ESPN"
     ],
     "votes": [
@@ -237295,7 +237586,6 @@
   },
   "John Schuhmann": {
     "affiliations": [
-      "NBA.com Jackson",
       "NBA.com"
     ],
     "votes": [
@@ -240680,6 +240970,335 @@
       "Associated Press"
     ],
     "votes": [
+      {
+        "year": "2016",
+        "award": "6MOY",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "Andre Iguodala",
+            "playerTeam": "GSW"
+          },
+          {
+            "place": "2nd",
+            "player": "Jamal Crawford",
+            "playerTeam": "LAC"
+          },
+          {
+            "place": "3rd",
+            "player": "Tristan Thompson",
+            "playerTeam": "CLE"
+          }
+        ]
+      },
+      {
+        "year": "2016",
+        "award": "All-Defensive",
+        "picks": [
+          {
+            "allNbaTeam": "1st",
+            "player": "Kawhi Leonard",
+            "playerTeam": "SAS"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Draymond Green",
+            "playerTeam": "GSW"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "DeAndre Jordan",
+            "playerTeam": "LAC"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Chris Paul",
+            "playerTeam": "LAC"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Jimmy Butler",
+            "playerTeam": "CHI"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Paul George",
+            "playerTeam": "IND"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Paul Millsap",
+            "playerTeam": "ATL"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Rudy Gobert",
+            "playerTeam": "UTA"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Ricky Rubio",
+            "playerTeam": "MIN"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Avery Bradley",
+            "playerTeam": "BOS"
+          }
+        ]
+      },
+      {
+        "year": "2016",
+        "award": "All-NBA",
+        "picks": [
+          {
+            "allNbaTeam": "1st",
+            "player": "Kawhi Leonard",
+            "playerTeam": "SAS"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "LeBron James",
+            "playerTeam": "CLE"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "DeMarcus Cousins",
+            "playerTeam": "SAC"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Stephen Curry",
+            "playerTeam": "GSW"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Russell Westbrook",
+            "playerTeam": "OKC"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Kevin Durant",
+            "playerTeam": "OKC"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Draymond Green",
+            "playerTeam": "GSW"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "DeAndre Jordan",
+            "playerTeam": "LAC"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Chris Paul",
+            "playerTeam": "LAC"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Kyle Lowry",
+            "playerTeam": "TOR"
+          },
+          {
+            "allNbaTeam": "3rd",
+            "player": "Paul George",
+            "playerTeam": "IND"
+          },
+          {
+            "allNbaTeam": "3rd",
+            "player": "Paul Millsap",
+            "playerTeam": "ATL"
+          },
+          {
+            "allNbaTeam": "3rd",
+            "player": "Karl-Anthony Towns",
+            "playerTeam": "MIN"
+          },
+          {
+            "allNbaTeam": "3rd",
+            "player": "Damian Lillard",
+            "playerTeam": "POR"
+          },
+          {
+            "allNbaTeam": "3rd",
+            "player": "Klay Thompson",
+            "playerTeam": "GSW"
+          }
+        ]
+      },
+      {
+        "year": "2016",
+        "award": "All-Rookie",
+        "picks": [
+          {
+            "allNbaTeam": "1st",
+            "player": "Karl-Anthony Towns",
+            "playerTeam": "MIN"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Devin Booker",
+            "playerTeam": "PHX"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Kristaps Porzingis",
+            "playerTeam": "NYK"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Nikola Joki\u0107",
+            "playerTeam": "DEN"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Justise Winslow",
+            "playerTeam": "MIA"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Jahlil Okafor",
+            "playerTeam": "PHI"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Myles Turner",
+            "playerTeam": "IND"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Trey Lyles",
+            "playerTeam": "UTA"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "D'Angelo Russell",
+            "playerTeam": "LAL"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Willie Cauley-Stein",
+            "playerTeam": "SAC"
+          }
+        ]
+      },
+      {
+        "year": "2016",
+        "award": "COY",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "David Joerger",
+            "playerTeam": "MEM*"
+          },
+          {
+            "place": "2nd",
+            "player": "Terry Stotts",
+            "playerTeam": "POR*"
+          },
+          {
+            "place": "3rd",
+            "player": "Gregg Popovich",
+            "playerTeam": "SA*"
+          }
+        ]
+      },
+      {
+        "year": "2016",
+        "award": "DPOY",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "Kawhi Leonard",
+            "playerTeam": "SAS"
+          },
+          {
+            "place": "2nd",
+            "player": "Draymond Green",
+            "playerTeam": "GSW"
+          },
+          {
+            "place": "3rd",
+            "player": "Paul Millsap",
+            "playerTeam": "ATL"
+          }
+        ]
+      },
+      {
+        "year": "2016",
+        "award": "MIP",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "Giannis Antetokounmpo",
+            "playerTeam": "MIL"
+          },
+          {
+            "place": "2nd",
+            "player": "CJ McCollum",
+            "playerTeam": "POR"
+          },
+          {
+            "place": "3rd",
+            "player": "Kemba Walker",
+            "playerTeam": "CHA"
+          }
+        ]
+      },
+      {
+        "year": "2016",
+        "award": "MVP",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "Stephen Curry",
+            "playerTeam": "GSW"
+          },
+          {
+            "place": "2nd",
+            "player": "Kawhi Leonard",
+            "playerTeam": "SAS"
+          },
+          {
+            "place": "3rd",
+            "player": "LeBron James",
+            "playerTeam": "CLE"
+          },
+          {
+            "place": "4th",
+            "player": "Kevin Durant",
+            "playerTeam": "OKC"
+          },
+          {
+            "place": "5th",
+            "player": "Russell Westbrook",
+            "playerTeam": "OKC"
+          }
+        ]
+      },
+      {
+        "year": "2016",
+        "award": "ROY",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "Karl-Anthony Towns",
+            "playerTeam": "MIN"
+          },
+          {
+            "place": "2nd",
+            "player": "Kristaps Porzingis",
+            "playerTeam": "NYK"
+          },
+          {
+            "place": "3rd",
+            "player": "Justise Winslow",
+            "playerTeam": "MIA"
+          }
+        ]
+      },
       {
         "year": "2017",
         "award": "6MOY",
@@ -246714,9 +247333,8 @@
   },
   "Kevin O'Connor": {
     "affiliations": [
-      "The Ringer Jackson",
-      "Yahoo! Sports",
-      "The Ringer"
+      "The Ringer",
+      "Yahoo! Sports"
     ],
     "votes": [
       {
@@ -251772,7 +252390,6 @@
   },
   "Kurt Helin": {
     "affiliations": [
-      "NBCSports.com Jackson",
       "NBCSports.com"
     ],
     "votes": [
@@ -256482,347 +257099,10 @@
       }
     ]
   },
-  "Manny Navaro": {
-    "affiliations": [
-      "Miami Herald"
-    ],
-    "votes": [
-      {
-        "year": "2017",
-        "award": "6MOY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "Andre Iguodala",
-            "playerTeam": "GSW"
-          },
-          {
-            "place": "2nd",
-            "player": "Lou Williams",
-            "playerTeam": "HOU"
-          },
-          {
-            "place": "3rd",
-            "player": "Tyler Johnson",
-            "playerTeam": "MIA"
-          }
-        ]
-      },
-      {
-        "year": "2017",
-        "award": "All-Defensive",
-        "picks": [
-          {
-            "allNbaTeam": "1st",
-            "player": "Draymond Green",
-            "playerTeam": "GSW"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Kawhi Leonard",
-            "playerTeam": "SAS"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Rudy Gobert",
-            "playerTeam": "UTA"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Klay Thompson",
-            "playerTeam": "GSW"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Chris Paul",
-            "playerTeam": "LAC"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Jimmy Butler",
-            "playerTeam": "CHI"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Giannis Antetokounmpo",
-            "playerTeam": "MIL"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Anthony Davis",
-            "playerTeam": "NOP"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Jrue Holiday",
-            "playerTeam": "NOP"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Tony Allen",
-            "playerTeam": "MEM"
-          }
-        ]
-      },
-      {
-        "year": "2017",
-        "award": "All-NBA",
-        "picks": [
-          {
-            "allNbaTeam": "1st",
-            "player": "Kawhi Leonard",
-            "playerTeam": "SAS"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "LeBron James",
-            "playerTeam": "CLE"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Rudy Gobert",
-            "playerTeam": "UTA"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "James Harden",
-            "playerTeam": "HOU"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Russell Westbrook",
-            "playerTeam": "OKC"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Anthony Davis",
-            "playerTeam": "NOP"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Draymond Green",
-            "playerTeam": "GSW"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Karl-Anthony Towns",
-            "playerTeam": "MIN"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Isaiah Thomas",
-            "playerTeam": "BOS"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Stephen Curry",
-            "playerTeam": "GSW"
-          },
-          {
-            "allNbaTeam": "3rd",
-            "player": "Kevin Durant",
-            "playerTeam": "GSW"
-          },
-          {
-            "allNbaTeam": "3rd",
-            "player": "Giannis Antetokounmpo",
-            "playerTeam": "MIL"
-          },
-          {
-            "allNbaTeam": "3rd",
-            "player": "Hassan Whiteside",
-            "playerTeam": "MIA"
-          },
-          {
-            "allNbaTeam": "3rd",
-            "player": "John Wall",
-            "playerTeam": "WAS"
-          },
-          {
-            "allNbaTeam": "3rd",
-            "player": "DeMar DeRozan",
-            "playerTeam": "TOR"
-          }
-        ]
-      },
-      {
-        "year": "2017",
-        "award": "All-Rookie",
-        "picks": [
-          {
-            "allNbaTeam": "1st",
-            "player": "Malcolm Brogdon",
-            "playerTeam": "MIL"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Joel Embiid",
-            "playerTeam": "PHI"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Dario Saric",
-            "playerTeam": "PHI"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Buddy Hield",
-            "playerTeam": "SAC"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Willy Hernangomez",
-            "playerTeam": "NYK"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Jamal Murray",
-            "playerTeam": "DEN"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Yogi Ferrell",
-            "playerTeam": "DAL"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Rodney McGruder",
-            "playerTeam": "MIA"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Brandon Ingram",
-            "playerTeam": "LAL"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Marquese Chriss",
-            "playerTeam": "PHX"
-          }
-        ]
-      },
-      {
-        "year": "2017",
-        "award": "COY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "Erik Spoelstra",
-            "playerTeam": "MIA"
-          },
-          {
-            "place": "2nd",
-            "player": "Mike D\u2019Antoni",
-            "playerTeam": "HOU"
-          },
-          {
-            "place": "3rd",
-            "player": "Brad Stevens",
-            "playerTeam": "BOS"
-          }
-        ]
-      },
-      {
-        "year": "2017",
-        "award": "DPOY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "Rudy Gobert",
-            "playerTeam": "UTA"
-          },
-          {
-            "place": "2nd",
-            "player": "Draymond Green",
-            "playerTeam": "GSW"
-          },
-          {
-            "place": "3rd",
-            "player": "Kawhi Leonard",
-            "playerTeam": "SAS"
-          }
-        ]
-      },
-      {
-        "year": "2017",
-        "award": "MIP",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "Giannis Antetokounmpo",
-            "playerTeam": "MIL"
-          },
-          {
-            "place": "2nd",
-            "player": "James Johnson",
-            "playerTeam": "MIA"
-          },
-          {
-            "place": "3rd",
-            "player": "Nikola Joki\u0107",
-            "playerTeam": "DEN"
-          }
-        ]
-      },
-      {
-        "year": "2017",
-        "award": "MVP",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "Russell Westbrook",
-            "playerTeam": "OKC"
-          },
-          {
-            "place": "2nd",
-            "player": "James Harden",
-            "playerTeam": "HOU"
-          },
-          {
-            "place": "3rd",
-            "player": "LeBron James",
-            "playerTeam": "CLE"
-          },
-          {
-            "place": "4th",
-            "player": "Kawhi Leonard",
-            "playerTeam": "SAS"
-          },
-          {
-            "place": "5th",
-            "player": "Isaiah Thomas",
-            "playerTeam": "BOS"
-          }
-        ]
-      },
-      {
-        "year": "2017",
-        "award": "ROY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "Malcolm Brogdon",
-            "playerTeam": "MIL"
-          },
-          {
-            "place": "2nd",
-            "player": "Joel Embiid",
-            "playerTeam": "PHI"
-          },
-          {
-            "place": "3rd",
-            "player": "Dario Saric",
-            "playerTeam": "PHI"
-          }
-        ]
-      }
-    ]
-  },
   "Marc Kestecher": {
     "affiliations": [
-      "ESPN Jackson",
-      "ESPN Radio",
-      "ESPN"
+      "ESPN",
+      "ESPN Radio"
     ],
     "votes": [
       {
@@ -260540,7 +260820,6 @@
   "Mark Jackson": {
     "affiliations": [
       "ABC/ESPN",
-      "ESPN Jackson",
       "ESPN"
     ],
     "votes": [
@@ -269248,7 +269527,6 @@
       "ESPN",
       "Showtime",
       "SHO",
-      "Showtime Jackson",
       "Fox Sports"
     ],
     "votes": [
@@ -274290,7 +274568,6 @@
   },
   "Ryan Wolstat": {
     "affiliations": [
-      "Toronto Sun",
       "The Toronto Sun"
     ],
     "votes": [
@@ -277646,7 +277923,6 @@
     "affiliations": [
       "WarnerMedia",
       "Turner Sports",
-      "WarnerMedia Jackson",
       "Turner"
     ],
     "votes": [
@@ -284033,8 +284309,7 @@
   },
   "Yoko Miyaji": {
     "affiliations": [
-      "Sports Graphic Number",
-      "Sports Graphic Number Jackson"
+      "Sports Graphic Number"
     ],
     "votes": [
       {
@@ -288663,7 +288938,6 @@
   },
   "Cassidy Hubbarth": {
     "affiliations": [
-      "ESPN Jackson",
       "ESPN"
     ],
     "votes": [
@@ -299360,6 +299634,335 @@
     ],
     "votes": [
       {
+        "year": "2017",
+        "award": "6MOY",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "Andre Iguodala",
+            "playerTeam": "GSW"
+          },
+          {
+            "place": "2nd",
+            "player": "Lou Williams",
+            "playerTeam": "HOU"
+          },
+          {
+            "place": "3rd",
+            "player": "Tyler Johnson",
+            "playerTeam": "MIA"
+          }
+        ]
+      },
+      {
+        "year": "2017",
+        "award": "All-Defensive",
+        "picks": [
+          {
+            "allNbaTeam": "1st",
+            "player": "Draymond Green",
+            "playerTeam": "GSW"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Kawhi Leonard",
+            "playerTeam": "SAS"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Rudy Gobert",
+            "playerTeam": "UTA"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Klay Thompson",
+            "playerTeam": "GSW"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Chris Paul",
+            "playerTeam": "LAC"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Jimmy Butler",
+            "playerTeam": "CHI"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Giannis Antetokounmpo",
+            "playerTeam": "MIL"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Anthony Davis",
+            "playerTeam": "NOP"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Jrue Holiday",
+            "playerTeam": "NOP"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Tony Allen",
+            "playerTeam": "MEM"
+          }
+        ]
+      },
+      {
+        "year": "2017",
+        "award": "All-NBA",
+        "picks": [
+          {
+            "allNbaTeam": "1st",
+            "player": "Kawhi Leonard",
+            "playerTeam": "SAS"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "LeBron James",
+            "playerTeam": "CLE"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Rudy Gobert",
+            "playerTeam": "UTA"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "James Harden",
+            "playerTeam": "HOU"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Russell Westbrook",
+            "playerTeam": "OKC"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Anthony Davis",
+            "playerTeam": "NOP"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Draymond Green",
+            "playerTeam": "GSW"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Karl-Anthony Towns",
+            "playerTeam": "MIN"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Isaiah Thomas",
+            "playerTeam": "BOS"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Stephen Curry",
+            "playerTeam": "GSW"
+          },
+          {
+            "allNbaTeam": "3rd",
+            "player": "Kevin Durant",
+            "playerTeam": "GSW"
+          },
+          {
+            "allNbaTeam": "3rd",
+            "player": "Giannis Antetokounmpo",
+            "playerTeam": "MIL"
+          },
+          {
+            "allNbaTeam": "3rd",
+            "player": "Hassan Whiteside",
+            "playerTeam": "MIA"
+          },
+          {
+            "allNbaTeam": "3rd",
+            "player": "John Wall",
+            "playerTeam": "WAS"
+          },
+          {
+            "allNbaTeam": "3rd",
+            "player": "DeMar DeRozan",
+            "playerTeam": "TOR"
+          }
+        ]
+      },
+      {
+        "year": "2017",
+        "award": "All-Rookie",
+        "picks": [
+          {
+            "allNbaTeam": "1st",
+            "player": "Malcolm Brogdon",
+            "playerTeam": "MIL"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Joel Embiid",
+            "playerTeam": "PHI"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Dario Saric",
+            "playerTeam": "PHI"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Buddy Hield",
+            "playerTeam": "SAC"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Willy Hernangomez",
+            "playerTeam": "NYK"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Jamal Murray",
+            "playerTeam": "DEN"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Yogi Ferrell",
+            "playerTeam": "DAL"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Rodney McGruder",
+            "playerTeam": "MIA"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Brandon Ingram",
+            "playerTeam": "LAL"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Marquese Chriss",
+            "playerTeam": "PHX"
+          }
+        ]
+      },
+      {
+        "year": "2017",
+        "award": "COY",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "Erik Spoelstra",
+            "playerTeam": "MIA"
+          },
+          {
+            "place": "2nd",
+            "player": "Mike D\u2019Antoni",
+            "playerTeam": "HOU"
+          },
+          {
+            "place": "3rd",
+            "player": "Brad Stevens",
+            "playerTeam": "BOS"
+          }
+        ]
+      },
+      {
+        "year": "2017",
+        "award": "DPOY",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "Rudy Gobert",
+            "playerTeam": "UTA"
+          },
+          {
+            "place": "2nd",
+            "player": "Draymond Green",
+            "playerTeam": "GSW"
+          },
+          {
+            "place": "3rd",
+            "player": "Kawhi Leonard",
+            "playerTeam": "SAS"
+          }
+        ]
+      },
+      {
+        "year": "2017",
+        "award": "MIP",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "Giannis Antetokounmpo",
+            "playerTeam": "MIL"
+          },
+          {
+            "place": "2nd",
+            "player": "James Johnson",
+            "playerTeam": "MIA"
+          },
+          {
+            "place": "3rd",
+            "player": "Nikola Joki\u0107",
+            "playerTeam": "DEN"
+          }
+        ]
+      },
+      {
+        "year": "2017",
+        "award": "MVP",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "Russell Westbrook",
+            "playerTeam": "OKC"
+          },
+          {
+            "place": "2nd",
+            "player": "James Harden",
+            "playerTeam": "HOU"
+          },
+          {
+            "place": "3rd",
+            "player": "LeBron James",
+            "playerTeam": "CLE"
+          },
+          {
+            "place": "4th",
+            "player": "Kawhi Leonard",
+            "playerTeam": "SAS"
+          },
+          {
+            "place": "5th",
+            "player": "Isaiah Thomas",
+            "playerTeam": "BOS"
+          }
+        ]
+      },
+      {
+        "year": "2017",
+        "award": "ROY",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "Malcolm Brogdon",
+            "playerTeam": "MIL"
+          },
+          {
+            "place": "2nd",
+            "player": "Joel Embiid",
+            "playerTeam": "PHI"
+          },
+          {
+            "place": "3rd",
+            "player": "Dario Saric",
+            "playerTeam": "PHI"
+          }
+        ]
+      },
+      {
         "year": "2018",
         "award": "6MOY",
         "picks": [
@@ -300686,7 +301289,6 @@
   },
   "Mike Ganter": {
     "affiliations": [
-      "Toronto Sun",
       "The Toronto Sun"
     ],
     "votes": [
@@ -301703,7 +302305,6 @@
   "Rob Mahoney": {
     "affiliations": [
       "Sports Illustrated",
-      "The Ringer Jackson",
       "The Ringer"
     ],
     "votes": [
@@ -305097,342 +305698,6 @@
       }
     ]
   },
-  "Vincent Goodwill": {
-    "affiliations": [
-      "NBC Sports Chicago"
-    ],
-    "votes": [
-      {
-        "year": "2018",
-        "award": "6MOY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "Lou Williams",
-            "playerTeam": "LAC"
-          },
-          {
-            "place": "2nd",
-            "player": "Eric Gordon",
-            "playerTeam": "HOU"
-          },
-          {
-            "place": "3rd",
-            "player": "Tomas Satoransky",
-            "playerTeam": "WAS"
-          }
-        ]
-      },
-      {
-        "year": "2018",
-        "award": "All-Defensive",
-        "picks": [
-          {
-            "allNbaTeam": "1st",
-            "player": "Paul George",
-            "playerTeam": "OKC"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Anthony Davis",
-            "playerTeam": "NOP"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Rudy Gobert",
-            "playerTeam": "UTA"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Victor Oladipo",
-            "playerTeam": "IND"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Chris Paul",
-            "playerTeam": "HOU"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Al Horford",
-            "playerTeam": "BOS"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Draymond Green",
-            "playerTeam": "GSW"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Joel Embiid",
-            "playerTeam": "PHI"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Jimmy Butler",
-            "playerTeam": "MIN"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Jrue Holiday",
-            "playerTeam": "NOP"
-          }
-        ]
-      },
-      {
-        "year": "2018",
-        "award": "All-NBA",
-        "picks": [
-          {
-            "allNbaTeam": "1st",
-            "player": "LeBron James",
-            "playerTeam": "CLE"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Giannis Antetokounmpo",
-            "playerTeam": "MIL"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Anthony Davis",
-            "playerTeam": "NOP"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Damian Lillard",
-            "playerTeam": "POR"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "James Harden",
-            "playerTeam": "HOU"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Kevin Durant",
-            "playerTeam": "GSW"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "LaMarcus Aldridge",
-            "playerTeam": "SAS"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Joel Embiid",
-            "playerTeam": "PHI"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Victor Oladipo",
-            "playerTeam": "IND"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Russell Westbrook",
-            "playerTeam": "OKC"
-          },
-          {
-            "allNbaTeam": "3rd",
-            "player": "Jimmy Butler",
-            "playerTeam": "MIN"
-          },
-          {
-            "allNbaTeam": "3rd",
-            "player": "Al Horford",
-            "playerTeam": "BOS"
-          },
-          {
-            "allNbaTeam": "3rd",
-            "player": "Nikola Joki\u0107",
-            "playerTeam": "DEN"
-          },
-          {
-            "allNbaTeam": "3rd",
-            "player": "DeMar DeRozan",
-            "playerTeam": "TOR"
-          },
-          {
-            "allNbaTeam": "3rd",
-            "player": "Stephen Curry",
-            "playerTeam": "GSW"
-          }
-        ]
-      },
-      {
-        "year": "2018",
-        "award": "All-Rookie",
-        "picks": [
-          {
-            "allNbaTeam": "1st",
-            "player": "Ben Simmons",
-            "playerTeam": "PHI"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Donovan Mitchell",
-            "playerTeam": "UTA"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Jayson Tatum",
-            "playerTeam": "BOS"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Lauri Markkanen",
-            "playerTeam": "CHI"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Kyle Kuzma",
-            "playerTeam": "LAL"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Josh Jackson",
-            "playerTeam": "PHX"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Dennis Smith Jr.",
-            "playerTeam": "DAL"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Lonzo Ball",
-            "playerTeam": "LAL"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "De'Aaron Fox",
-            "playerTeam": "SAC"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "John Collins",
-            "playerTeam": "ATL"
-          }
-        ]
-      },
-      {
-        "year": "2018",
-        "award": "COY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "Nate McMillan",
-            "playerTeam": "IND"
-          },
-          {
-            "place": "2nd",
-            "player": "Quin Snyder",
-            "playerTeam": "UTA"
-          },
-          {
-            "place": "3rd",
-            "player": "Dwane Casey",
-            "playerTeam": "TOR"
-          }
-        ]
-      },
-      {
-        "year": "2018",
-        "award": "DPOY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "Rudy Gobert",
-            "playerTeam": "UTA"
-          },
-          {
-            "place": "2nd",
-            "player": "Anthony Davis",
-            "playerTeam": "NOP"
-          },
-          {
-            "place": "3rd",
-            "player": "Joel Embiid",
-            "playerTeam": "PHI"
-          }
-        ]
-      },
-      {
-        "year": "2018",
-        "award": "MIP",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "Victor Oladipo",
-            "playerTeam": "IND"
-          },
-          {
-            "place": "2nd",
-            "player": "Andre Drummond",
-            "playerTeam": "DET"
-          },
-          {
-            "place": "3rd",
-            "player": "Spencer Dinwiddie",
-            "playerTeam": "BKN"
-          }
-        ]
-      },
-      {
-        "year": "2018",
-        "award": "MVP",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "James Harden",
-            "playerTeam": "HOU"
-          },
-          {
-            "place": "2nd",
-            "player": "Anthony Davis",
-            "playerTeam": "NOP"
-          },
-          {
-            "place": "3rd",
-            "player": "LeBron James",
-            "playerTeam": "CLE"
-          },
-          {
-            "place": "4th",
-            "player": "Giannis Antetokounmpo",
-            "playerTeam": "MIL"
-          },
-          {
-            "place": "5th",
-            "player": "Damian Lillard",
-            "playerTeam": "POR"
-          }
-        ]
-      },
-      {
-        "year": "2018",
-        "award": "ROY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "Ben Simmons",
-            "playerTeam": "PHI"
-          },
-          {
-            "place": "2nd",
-            "player": "Donovan Mitchell",
-            "playerTeam": "UTA"
-          },
-          {
-            "place": "3rd",
-            "player": "Jayson Tatum",
-            "playerTeam": "BOS"
-          }
-        ]
-      }
-    ]
-  },
   "Will Guillory": {
     "affiliations": [
       "New Orleans Times-Picayune",
@@ -307830,7 +308095,7 @@
   },
   "Xavier Vaution": {
     "affiliations": [
-      "BeIn Sport"
+      "beIN Sports"
     ],
     "votes": [
       {
@@ -310539,342 +310804,6 @@
             "place": "3rd",
             "player": "VJ Edgecombe",
             "playerTeam": "PHI"
-          }
-        ]
-      }
-    ]
-  },
-  "A. Sherrod Blakely": {
-    "affiliations": [
-      "NBC Sports Boston"
-    ],
-    "votes": [
-      {
-        "year": "2019",
-        "award": "6MOY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "Lou Williams",
-            "playerTeam": "LAC"
-          },
-          {
-            "place": "2nd",
-            "player": "Terrence Ross",
-            "playerTeam": "ORL"
-          },
-          {
-            "place": "3rd",
-            "player": "Domantas Sabonis",
-            "playerTeam": "IND"
-          }
-        ]
-      },
-      {
-        "year": "2019",
-        "award": "All-Defensive",
-        "picks": [
-          {
-            "allNbaTeam": "1st",
-            "player": "Giannis Antetokounmpo",
-            "playerTeam": "MIL"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Paul George",
-            "playerTeam": "OKC"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Joel Embiid",
-            "playerTeam": "PHI"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Marcus Smart",
-            "playerTeam": "BOS"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Patrick Beverley",
-            "playerTeam": "LAC"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Myles Turner",
-            "playerTeam": "IND"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Kawhi Leonard",
-            "playerTeam": "TOR"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Rudy Gobert",
-            "playerTeam": "UTA"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Jrue Holiday",
-            "playerTeam": "NOP"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Eric Bledsoe",
-            "playerTeam": "MIL"
-          }
-        ]
-      },
-      {
-        "year": "2019",
-        "award": "All-NBA",
-        "picks": [
-          {
-            "allNbaTeam": "1st",
-            "player": "Giannis Antetokounmpo",
-            "playerTeam": "MIL"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Paul George",
-            "playerTeam": "OKC"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Joel Embiid",
-            "playerTeam": "PHI"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Stephen Curry",
-            "playerTeam": "GSW"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "James Harden",
-            "playerTeam": "HOU"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Kawhi Leonard",
-            "playerTeam": "TOR"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Kevin Durant",
-            "playerTeam": "GSW"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Nikola Joki\u0107",
-            "playerTeam": "DEN"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Russell Westbrook",
-            "playerTeam": "OKC"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Kyrie Irving",
-            "playerTeam": "BOS"
-          },
-          {
-            "allNbaTeam": "3rd",
-            "player": "LeBron James",
-            "playerTeam": "LAL"
-          },
-          {
-            "allNbaTeam": "3rd",
-            "player": "Ben Simmons",
-            "playerTeam": "PHI"
-          },
-          {
-            "allNbaTeam": "3rd",
-            "player": "Karl-Anthony Towns",
-            "playerTeam": "MIN"
-          },
-          {
-            "allNbaTeam": "3rd",
-            "player": "Damian Lillard",
-            "playerTeam": "POR"
-          },
-          {
-            "allNbaTeam": "3rd",
-            "player": "Donovan Mitchell",
-            "playerTeam": "UTA"
-          }
-        ]
-      },
-      {
-        "year": "2019",
-        "award": "All-Rookie",
-        "picks": [
-          {
-            "allNbaTeam": "1st",
-            "player": "Trae Young",
-            "playerTeam": "ATL"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Luka Don\u010di\u0107",
-            "playerTeam": "DAL"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Collin Sexton",
-            "playerTeam": "CLE"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Marvin Bagley III",
-            "playerTeam": "SAC"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Deandre Ayton",
-            "playerTeam": "PHX"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Kevin Huerter",
-            "playerTeam": "ATL"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Mitchell Robinson",
-            "playerTeam": "NYK"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Shai Gilgeous-Alexander",
-            "playerTeam": "LAC"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Landry Shamet",
-            "playerTeam": "LAC"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Jaren Jackson Jr.",
-            "playerTeam": "MEM"
-          }
-        ]
-      },
-      {
-        "year": "2019",
-        "award": "COY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "Doc Rivers",
-            "playerTeam": "LAC"
-          },
-          {
-            "place": "2nd",
-            "player": "Mike Malone",
-            "playerTeam": "DEN"
-          },
-          {
-            "place": "3rd",
-            "player": "Nate McMillan",
-            "playerTeam": "IND"
-          }
-        ]
-      },
-      {
-        "year": "2019",
-        "award": "DPOY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "Giannis Antetokounmpo",
-            "playerTeam": "MIL"
-          },
-          {
-            "place": "2nd",
-            "player": "Joel Embiid",
-            "playerTeam": "PHI"
-          },
-          {
-            "place": "3rd",
-            "player": "Paul George",
-            "playerTeam": "OKC"
-          }
-        ]
-      },
-      {
-        "year": "2019",
-        "award": "MIP",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "Pascal Siakam",
-            "playerTeam": "TOR"
-          },
-          {
-            "place": "2nd",
-            "player": "Buddy Hield",
-            "playerTeam": "SAC"
-          },
-          {
-            "place": "3rd",
-            "player": "D'Angelo Russell",
-            "playerTeam": "BKN"
-          }
-        ]
-      },
-      {
-        "year": "2019",
-        "award": "MVP",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "Giannis Antetokounmpo",
-            "playerTeam": "MIL"
-          },
-          {
-            "place": "2nd",
-            "player": "James Harden",
-            "playerTeam": "HOU"
-          },
-          {
-            "place": "3rd",
-            "player": "Nikola Joki\u0107",
-            "playerTeam": "DEN"
-          },
-          {
-            "place": "4th",
-            "player": "Stephen Curry",
-            "playerTeam": "GSW"
-          },
-          {
-            "place": "5th",
-            "player": "Paul George",
-            "playerTeam": "OKC"
-          }
-        ]
-      },
-      {
-        "year": "2019",
-        "award": "ROY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "Trae Young",
-            "playerTeam": "ATL"
-          },
-          {
-            "place": "2nd",
-            "player": "Luka Don\u010di\u0107",
-            "playerTeam": "DAL"
-          },
-          {
-            "place": "3rd",
-            "player": "Collin Sexton",
-            "playerTeam": "CLE"
           }
         ]
       }
@@ -314613,7 +314542,6 @@
   },
   "Zach Harper": {
     "affiliations": [
-      "The Athletic Jackson",
       "The Athletic"
     ],
     "votes": [
@@ -326739,7 +326667,6 @@
   },
   "Dave Pasch": {
     "affiliations": [
-      "ESPN Jackson",
       "ESPN",
       "ESPN/ABC"
     ],
@@ -329464,8 +329391,7 @@
   },
   "Duane Rankin": {
     "affiliations": [
-      "Arizona Republic",
-      "Arizona Republic Jackson"
+      "Arizona Republic"
     ],
     "votes": [
       {
@@ -332188,7 +332114,6 @@
   },
   "Josh Robbins": {
     "affiliations": [
-      "The Athletic Jackson",
       "The Athletic"
     ],
     "votes": [
@@ -342933,7 +342858,6 @@
   },
   "Shams Charania": {
     "affiliations": [
-      "The Athletic/Stadium Jackson",
       "The Athletic/Stadium"
     ],
     "votes": [
@@ -344628,7 +344552,6 @@
   },
   "Dan Devine": {
     "affiliations": [
-      "Yahoo! Sports Jackson",
       "Yahoo! Sports",
       "The Ringer"
     ],
@@ -347024,7 +346947,6 @@
   },
   "Chris Fedor": {
     "affiliations": [
-      "Clevleand.com",
       "Cleveland.com"
     ],
     "votes": [
@@ -351085,8 +351007,7 @@
   },
   "Andy Larsen": {
     "affiliations": [
-      "Salt Lake Tribune",
-      "Salt Lake Tribune Jackson"
+      "Salt Lake Tribune"
     ],
     "votes": [
       {
@@ -354175,7 +354096,6 @@
   },
   "Shaun Powell": {
     "affiliations": [
-      "NBA.com Jackson",
       "NBA.com"
     ],
     "votes": [
@@ -356570,10 +356490,8 @@
   },
   "Remi Reverchon": {
     "affiliations": [
-      "BeIN Sports",
-      "beIN Sports Jackson",
-      "BeIN Sport (France)",
-      "beIN Sports"
+      "beIN Sports",
+      "BeIN Sport (France)"
     ],
     "votes": [
       {
@@ -358639,8 +358557,7 @@
   "Simone Sandri": {
     "affiliations": [
       "La Gazzetta dello Sport",
-      "Gazzetta.it",
-      "La Gazzetta Dello Sport"
+      "Gazzetta.it"
     ],
     "votes": [
       {
@@ -361699,6 +361616,143 @@
             "place": "3rd",
             "player": "Norman Powell",
             "playerTeam": "LAC"
+          }
+        ]
+      },
+      {
+        "year": "2023",
+        "award": "All-Defensive",
+        "picks": [
+          {
+            "allNbaTeam": "1st",
+            "player": "Jaren Jr.",
+            "playerTeam": "MEM"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Evan Mobley",
+            "playerTeam": "CLE"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Brook Lopez",
+            "playerTeam": "MIL"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Jrue Holiday",
+            "playerTeam": "MIL"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Marcus Smart",
+            "playerTeam": "BOS"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Draymond Green",
+            "playerTeam": "GSW"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Giannis Antetokounmpo",
+            "playerTeam": "MIL"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Anthony Davis",
+            "playerTeam": "LAL"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Alex Caruso",
+            "playerTeam": "CHI"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Delon Wright",
+            "playerTeam": "WAS"
+          }
+        ]
+      },
+      {
+        "year": "2023",
+        "award": "All-NBA",
+        "picks": [
+          {
+            "allNbaTeam": "1st",
+            "player": "Jayson Tatum",
+            "playerTeam": "BOS"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Giannis Antetokounmpo",
+            "playerTeam": "MIL"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Joel Embiid",
+            "playerTeam": "PHI"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Donovan Mitchell",
+            "playerTeam": "CLE"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Stephen Curry",
+            "playerTeam": "GSW"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Julius Randle",
+            "playerTeam": "NYK"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Kawhi Leonard",
+            "playerTeam": "LAC"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Nikola Joki\u0107",
+            "playerTeam": "DEN"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Jrue Holiday",
+            "playerTeam": "MIL"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Jalen Brunson",
+            "playerTeam": "NYK"
+          },
+          {
+            "allNbaTeam": "3rd",
+            "player": "Kevin Durant",
+            "playerTeam": "PHX"
+          },
+          {
+            "allNbaTeam": "3rd",
+            "player": "LeBron James",
+            "playerTeam": "LAL"
+          },
+          {
+            "allNbaTeam": "3rd",
+            "player": "Anthony Davis",
+            "playerTeam": "LAL"
+          },
+          {
+            "allNbaTeam": "3rd",
+            "player": "Shai Gilgeous-Alexander",
+            "playerTeam": "OKC"
+          },
+          {
+            "allNbaTeam": "3rd",
+            "player": "De'Aaron Fox",
+            "playerTeam": "SAC"
           }
         ]
       },
@@ -368719,8 +368773,6 @@
   },
   "Scott Kushner": {
     "affiliations": [
-      "New Orleans Times Picayune",
-      "New Orleans Times-Pic",
       "New Orleans Times-Picayune"
     ],
     "votes": [
@@ -375888,6 +375940,356 @@
         ]
       },
       {
+        "year": "2023",
+        "award": "6MOY",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "Immanuel Quickley",
+            "playerTeam": "NYK"
+          },
+          {
+            "place": "2nd",
+            "player": "Malcolm Brogdon",
+            "playerTeam": "BOS"
+          },
+          {
+            "place": "3rd",
+            "player": "Tyus Jones",
+            "playerTeam": "MEM"
+          }
+        ]
+      },
+      {
+        "year": "2023",
+        "award": "All-Defensive",
+        "picks": [
+          {
+            "allNbaTeam": "1st",
+            "player": "Evan Mobley",
+            "playerTeam": "CLE"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Jaren Jackson Jr.",
+            "playerTeam": "MEM"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Brook Lopez",
+            "playerTeam": "MIL"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Jrue Holiday",
+            "playerTeam": "MIL"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Derrick White",
+            "playerTeam": "BOS"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "OG Anunoby",
+            "playerTeam": "TOR"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Jaden McDaniels",
+            "playerTeam": "MIN"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Draymond Green",
+            "playerTeam": "GSW"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Dillon Brooks",
+            "playerTeam": "MEM"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Alex Caruso",
+            "playerTeam": "CHI"
+          }
+        ]
+      },
+      {
+        "year": "2023",
+        "award": "All-NBA",
+        "picks": [
+          {
+            "allNbaTeam": "1st",
+            "player": "Giannis Antetokounmpo",
+            "playerTeam": "MIL"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Jayson Tatum",
+            "playerTeam": "BOS"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Joel Embiid",
+            "playerTeam": "PHI"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Shai Gilgeous-Alexander",
+            "playerTeam": "OKC"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Luka Don\u010di\u0107",
+            "playerTeam": "DAL"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Jimmy Butler",
+            "playerTeam": "MIA"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Anthony Davis",
+            "playerTeam": "LAL"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Nikola Joki\u0107",
+            "playerTeam": "DEN"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Damian Lillard",
+            "playerTeam": "POR"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Donovan Mitchell",
+            "playerTeam": "CLE"
+          },
+          {
+            "allNbaTeam": "3rd",
+            "player": "Lauri Markkanen",
+            "playerTeam": "UTA"
+          },
+          {
+            "allNbaTeam": "3rd",
+            "player": "Julius Randle",
+            "playerTeam": "NYK"
+          },
+          {
+            "allNbaTeam": "3rd",
+            "player": "Domantas Sabonis",
+            "playerTeam": "SAC"
+          },
+          {
+            "allNbaTeam": "3rd",
+            "player": "Stephen Curry",
+            "playerTeam": "GSW"
+          },
+          {
+            "allNbaTeam": "3rd",
+            "player": "De'Aaron Fox",
+            "playerTeam": "SAC"
+          }
+        ]
+      },
+      {
+        "year": "2023",
+        "award": "All-Rookie",
+        "picks": [
+          {
+            "allNbaTeam": "1st",
+            "player": "Paolo Banchero",
+            "playerTeam": "ORL"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Walker Kessler",
+            "playerTeam": "UTA"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Jalen Williams",
+            "playerTeam": "OKC"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Jaden Ivey",
+            "playerTeam": "DET"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Keegan Murray",
+            "playerTeam": "SAC"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Bennedict Mathurin",
+            "playerTeam": "IND"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Andrew Nembhard",
+            "playerTeam": "IND"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Shaedon Sharpe",
+            "playerTeam": "POR"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Jalen Duren",
+            "playerTeam": "DET"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Jabari Smith Jr.",
+            "playerTeam": "HOU"
+          }
+        ]
+      },
+      {
+        "year": "2023",
+        "award": "CLUTCH",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "De'Aaron Fox",
+            "playerTeam": "SAC"
+          },
+          {
+            "place": "2nd",
+            "player": "DeMar DeRozan",
+            "playerTeam": "CHI"
+          },
+          {
+            "place": "3rd",
+            "player": "Jimmy Butler",
+            "playerTeam": "MIA"
+          }
+        ]
+      },
+      {
+        "year": "2023",
+        "award": "COY",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "Mike Brown",
+            "playerTeam": "SAC"
+          },
+          {
+            "place": "2nd",
+            "player": "Mark Daigneault",
+            "playerTeam": "OKC"
+          },
+          {
+            "place": "3rd",
+            "player": "Joe Mazzulla",
+            "playerTeam": "BOS"
+          }
+        ]
+      },
+      {
+        "year": "2023",
+        "award": "DPOY",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "Jaren Jackson Jr.",
+            "playerTeam": "MEM"
+          },
+          {
+            "place": "2nd",
+            "player": "Brook Lopez",
+            "playerTeam": "MIL"
+          },
+          {
+            "place": "3rd",
+            "player": "Evan Mobley",
+            "playerTeam": "CLE"
+          }
+        ]
+      },
+      {
+        "year": "2023",
+        "award": "MIP",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "Lauri Markkanen",
+            "playerTeam": "UTA"
+          },
+          {
+            "place": "2nd",
+            "player": "Shai Gilgeous-Alexander",
+            "playerTeam": "OKC"
+          },
+          {
+            "place": "3rd",
+            "player": "Jalen Brunson",
+            "playerTeam": "NYK"
+          }
+        ]
+      },
+      {
+        "year": "2023",
+        "award": "MVP",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "Joel Embiid",
+            "playerTeam": "PHI"
+          },
+          {
+            "place": "2nd",
+            "player": "Nikola Joki\u0107",
+            "playerTeam": "DEN"
+          },
+          {
+            "place": "3rd",
+            "player": "Giannis Antetokounmpo",
+            "playerTeam": "MIL"
+          },
+          {
+            "place": "4th",
+            "player": "Jayson Tatum",
+            "playerTeam": "BOS"
+          },
+          {
+            "place": "5th",
+            "player": "Shai Gilgeous-Alexander",
+            "playerTeam": "OKC"
+          }
+        ]
+      },
+      {
+        "year": "2023",
+        "award": "ROY",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "Paolo Banchero",
+            "playerTeam": "ORL"
+          },
+          {
+            "place": "2nd",
+            "player": "Walker Kessler",
+            "playerTeam": "UTA"
+          },
+          {
+            "place": "3rd",
+            "player": "Jalen Williams",
+            "playerTeam": "OKC"
+          }
+        ]
+      },
+      {
         "year": "2025",
         "award": "6MOY",
         "picks": [
@@ -378251,6 +378653,143 @@
             "place": "3rd",
             "player": "Norman Powell",
             "playerTeam": "LAC"
+          }
+        ]
+      },
+      {
+        "year": "2023",
+        "award": "All-Defensive",
+        "picks": [
+          {
+            "allNbaTeam": "1st",
+            "player": "Jaren Jr.",
+            "playerTeam": "MEM"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Evan Mobley",
+            "playerTeam": "CLE"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Brook Lopez",
+            "playerTeam": "MIL"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Jrue Holiday",
+            "playerTeam": "MIL"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Derrick White",
+            "playerTeam": "BOS"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Giannis Antetokounmpo",
+            "playerTeam": "MIL"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "OG Anunoby",
+            "playerTeam": "TOR"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Bam Adebayo",
+            "playerTeam": "MIA"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Dillon Brooks",
+            "playerTeam": "MEM"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Alex Caruso",
+            "playerTeam": "CHI"
+          }
+        ]
+      },
+      {
+        "year": "2023",
+        "award": "All-NBA",
+        "picks": [
+          {
+            "allNbaTeam": "1st",
+            "player": "Giannis Antetokounmpo",
+            "playerTeam": "MIL"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Jayson Tatum",
+            "playerTeam": "BOS"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Nikola Joki\u0107",
+            "playerTeam": "DEN"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Luka Don\u010di\u0107",
+            "playerTeam": "DAL"
+          },
+          {
+            "allNbaTeam": "1st",
+            "player": "Shai Gilgeous-Alexander",
+            "playerTeam": "OKC"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Jaylen Brown",
+            "playerTeam": "BOS"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Jimmy Butler",
+            "playerTeam": "MIA"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Joel Embiid",
+            "playerTeam": "PHI"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Damian Lillard",
+            "playerTeam": "POR"
+          },
+          {
+            "allNbaTeam": "2nd",
+            "player": "Donovan Mitchell",
+            "playerTeam": "CLE"
+          },
+          {
+            "allNbaTeam": "3rd",
+            "player": "Julius Randle",
+            "playerTeam": "NYK"
+          },
+          {
+            "allNbaTeam": "3rd",
+            "player": "Kawhi Leonard",
+            "playerTeam": "LAC"
+          },
+          {
+            "allNbaTeam": "3rd",
+            "player": "Domantas Sabonis",
+            "playerTeam": "SAC"
+          },
+          {
+            "allNbaTeam": "3rd",
+            "player": "De'Aaron Fox",
+            "playerTeam": "SAC"
+          },
+          {
+            "allNbaTeam": "3rd",
+            "player": "Stephen Curry",
+            "playerTeam": "GSW"
           }
         ]
       },
@@ -385002,7 +385541,6 @@
   },
   "Kendrick Perkins": {
     "affiliations": [
-      "ESPN Jackson",
       "ESPN"
     ],
     "votes": [
@@ -388477,9 +389015,8 @@
   "Khobi Price": {
     "affiliations": [
       "Southern California News Group",
-      "Orlando Sentinel Jackson",
-      "California Post",
-      "Orlando Sentinel"
+      "Orlando Sentinel",
+      "California Post"
     ],
     "votes": [
       {
@@ -392960,7 +393497,6 @@
   },
   "Ohm Youngmisuk": {
     "affiliations": [
-      "ESPN Jackson",
       "ESPN"
     ],
     "votes": [
@@ -394347,7 +394883,6 @@
   },
   "Maxime Aubin": {
     "affiliations": [
-      "L'Equipe Jackson",
       "L'Equipe"
     ],
     "votes": [
@@ -395755,8 +396290,7 @@
   },
   "Eduardo Barao": {
     "affiliations": [
-      "BAND",
-      "BAND Jackson"
+      "BAND"
     ],
     "votes": [
       {
@@ -396113,7 +396647,6 @@
   },
   "Jovan Buha": {
     "affiliations": [
-      "The Athletic Jackson",
       "The Athletic"
     ],
     "votes": [
@@ -398228,8 +398761,7 @@
   },
   "Aaron Fentress": {
     "affiliations": [
-      "The Oregonian",
-      "The Oregonian Jackson"
+      "The Oregonian"
     ],
     "votes": [
       {
@@ -400344,8 +400876,7 @@
   },
   "Madeline Kenney": {
     "affiliations": [
-      "Bay Area News Group",
-      "Bay Area News Group Jackson"
+      "Bay Area News Group"
     ],
     "votes": [
       {
@@ -401759,9 +402290,8 @@
   },
   "Chao Meng": {
     "affiliations": [
-      "Tencent Jackson",
-      "ESPN Tencent",
       "Tencent",
+      "ESPN-Tencent",
       "TENCENT-ESPN",
       "ESPN (China)"
     ],
@@ -403170,7 +403700,6 @@
   },
   "Yoav Modai": {
     "affiliations": [
-      "Sport 5 Jackson",
       "Sport 5"
     ],
     "votes": [
@@ -404578,7 +405107,6 @@
   },
   "JJ Redick": {
     "affiliations": [
-      "ESPN Jackson",
       "ESPN"
     ],
     "votes": [
@@ -405279,363 +405807,6 @@
             "place": "3rd",
             "player": "Brandon Miller",
             "playerTeam": "CHA"
-          }
-        ]
-      }
-    ]
-  },
-  "Omari Sankofa": {
-    "affiliations": [
-      "Detroit Free Press"
-    ],
-    "votes": [
-      {
-        "year": "2023",
-        "award": "6MOY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "Immanuel Quickley",
-            "playerTeam": "NYK"
-          },
-          {
-            "place": "2nd",
-            "player": "Malcolm Brogdon",
-            "playerTeam": "BOS"
-          },
-          {
-            "place": "3rd",
-            "player": "Tyus Jones",
-            "playerTeam": "MEM"
-          }
-        ]
-      },
-      {
-        "year": "2023",
-        "award": "All-Defensive",
-        "picks": [
-          {
-            "allNbaTeam": "1st",
-            "player": "Evan Mobley",
-            "playerTeam": "CLE"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Jaren Jackson Jr.",
-            "playerTeam": "MEM"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Brook Lopez",
-            "playerTeam": "MIL"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Jrue Holiday",
-            "playerTeam": "MIL"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Derrick White",
-            "playerTeam": "BOS"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "OG Anunoby",
-            "playerTeam": "TOR"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Jaden McDaniels",
-            "playerTeam": "MIN"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Draymond Green",
-            "playerTeam": "GSW"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Dillon Brooks",
-            "playerTeam": "MEM"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Alex Caruso",
-            "playerTeam": "CHI"
-          }
-        ]
-      },
-      {
-        "year": "2023",
-        "award": "All-NBA",
-        "picks": [
-          {
-            "allNbaTeam": "1st",
-            "player": "Giannis Antetokounmpo",
-            "playerTeam": "MIL"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Jayson Tatum",
-            "playerTeam": "BOS"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Joel Embiid",
-            "playerTeam": "PHI"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Shai Gilgeous-Alexander",
-            "playerTeam": "OKC"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Luka Don\u010di\u0107",
-            "playerTeam": "DAL"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Jimmy Butler",
-            "playerTeam": "MIA"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Anthony Davis",
-            "playerTeam": "LAL"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Nikola Joki\u0107",
-            "playerTeam": "DEN"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Damian Lillard",
-            "playerTeam": "POR"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Donovan Mitchell",
-            "playerTeam": "CLE"
-          },
-          {
-            "allNbaTeam": "3rd",
-            "player": "Lauri Markkanen",
-            "playerTeam": "UTA"
-          },
-          {
-            "allNbaTeam": "3rd",
-            "player": "Julius Randle",
-            "playerTeam": "NYK"
-          },
-          {
-            "allNbaTeam": "3rd",
-            "player": "Domantas Sabonis",
-            "playerTeam": "SAC"
-          },
-          {
-            "allNbaTeam": "3rd",
-            "player": "Stephen Curry",
-            "playerTeam": "GSW"
-          },
-          {
-            "allNbaTeam": "3rd",
-            "player": "De'Aaron Fox",
-            "playerTeam": "SAC"
-          }
-        ]
-      },
-      {
-        "year": "2023",
-        "award": "All-Rookie",
-        "picks": [
-          {
-            "allNbaTeam": "1st",
-            "player": "Paolo Banchero",
-            "playerTeam": "ORL"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Walker Kessler",
-            "playerTeam": "UTA"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Jalen Williams",
-            "playerTeam": "OKC"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Jaden Ivey",
-            "playerTeam": "DET"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Keegan Murray",
-            "playerTeam": "SAC"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Bennedict Mathurin",
-            "playerTeam": "IND"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Andrew Nembhard",
-            "playerTeam": "IND"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Shaedon Sharpe",
-            "playerTeam": "POR"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Jalen Duren",
-            "playerTeam": "DET"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Jabari Smith Jr.",
-            "playerTeam": "HOU"
-          }
-        ]
-      },
-      {
-        "year": "2023",
-        "award": "CLUTCH",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "De'Aaron Fox",
-            "playerTeam": "SAC"
-          },
-          {
-            "place": "2nd",
-            "player": "DeMar DeRozan",
-            "playerTeam": "CHI"
-          },
-          {
-            "place": "3rd",
-            "player": "Jimmy Butler",
-            "playerTeam": "MIA"
-          }
-        ]
-      },
-      {
-        "year": "2023",
-        "award": "COY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "Mike Brown",
-            "playerTeam": "SAC"
-          },
-          {
-            "place": "2nd",
-            "player": "Mark Daigneault",
-            "playerTeam": "OKC"
-          },
-          {
-            "place": "3rd",
-            "player": "Joe Mazzulla",
-            "playerTeam": "BOS"
-          }
-        ]
-      },
-      {
-        "year": "2023",
-        "award": "DPOY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "Jaren Jackson Jr.",
-            "playerTeam": "MEM"
-          },
-          {
-            "place": "2nd",
-            "player": "Brook Lopez",
-            "playerTeam": "MIL"
-          },
-          {
-            "place": "3rd",
-            "player": "Evan Mobley",
-            "playerTeam": "CLE"
-          }
-        ]
-      },
-      {
-        "year": "2023",
-        "award": "MIP",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "Lauri Markkanen",
-            "playerTeam": "UTA"
-          },
-          {
-            "place": "2nd",
-            "player": "Shai Gilgeous-Alexander",
-            "playerTeam": "OKC"
-          },
-          {
-            "place": "3rd",
-            "player": "Jalen Brunson",
-            "playerTeam": "NYK"
-          }
-        ]
-      },
-      {
-        "year": "2023",
-        "award": "MVP",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "Joel Embiid",
-            "playerTeam": "PHI"
-          },
-          {
-            "place": "2nd",
-            "player": "Nikola Joki\u0107",
-            "playerTeam": "DEN"
-          },
-          {
-            "place": "3rd",
-            "player": "Giannis Antetokounmpo",
-            "playerTeam": "MIL"
-          },
-          {
-            "place": "4th",
-            "player": "Jayson Tatum",
-            "playerTeam": "BOS"
-          },
-          {
-            "place": "5th",
-            "player": "Shai Gilgeous-Alexander",
-            "playerTeam": "OKC"
-          }
-        ]
-      },
-      {
-        "year": "2023",
-        "award": "ROY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "Paolo Banchero",
-            "playerTeam": "ORL"
-          },
-          {
-            "place": "2nd",
-            "player": "Walker Kessler",
-            "playerTeam": "UTA"
-          },
-          {
-            "place": "3rd",
-            "player": "Jalen Williams",
-            "playerTeam": "OKC"
           }
         ]
       }
@@ -406914,8 +407085,7 @@
   },
   "David Villafranca": {
     "affiliations": [
-      "EFE News",
-      "EFE News Jackson"
+      "EFE News"
     ],
     "votes": [
       {
@@ -407265,296 +407435,6 @@
             "place": "3rd",
             "player": "Jalen Williams",
             "playerTeam": "OKC"
-          }
-        ]
-      }
-    ]
-  },
-  "Stephen Smith": {
-    "affiliations": [
-      "A. ESPN",
-      "A. ESPN Jackson"
-    ],
-    "votes": [
-      {
-        "year": "2023",
-        "award": "All-Defensive",
-        "picks": [
-          {
-            "allNbaTeam": "1st",
-            "player": "Jaren Jr.",
-            "playerTeam": "MEM"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Evan Mobley",
-            "playerTeam": "CLE"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Brook Lopez",
-            "playerTeam": "MIL"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Jrue Holiday",
-            "playerTeam": "MIL"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Marcus Smart",
-            "playerTeam": "BOS"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Draymond Green",
-            "playerTeam": "GSW"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Giannis Antetokounmpo",
-            "playerTeam": "MIL"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Anthony Davis",
-            "playerTeam": "LAL"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Alex Caruso",
-            "playerTeam": "CHI"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Delon Wright",
-            "playerTeam": "WAS"
-          }
-        ]
-      },
-      {
-        "year": "2023",
-        "award": "All-NBA",
-        "picks": [
-          {
-            "allNbaTeam": "1st",
-            "player": "Jayson Tatum",
-            "playerTeam": "BOS"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Giannis Antetokounmpo",
-            "playerTeam": "MIL"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Joel Embiid",
-            "playerTeam": "PHI"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Donovan Mitchell",
-            "playerTeam": "CLE"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Stephen Curry",
-            "playerTeam": "GSW"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Julius Randle",
-            "playerTeam": "NYK"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Kawhi Leonard",
-            "playerTeam": "LAC"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Nikola Joki\u0107",
-            "playerTeam": "DEN"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Jrue Holiday",
-            "playerTeam": "MIL"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Jalen Brunson",
-            "playerTeam": "NYK"
-          },
-          {
-            "allNbaTeam": "3rd",
-            "player": "Kevin Durant",
-            "playerTeam": "PHX"
-          },
-          {
-            "allNbaTeam": "3rd",
-            "player": "LeBron James",
-            "playerTeam": "LAL"
-          },
-          {
-            "allNbaTeam": "3rd",
-            "player": "Anthony Davis",
-            "playerTeam": "LAL"
-          },
-          {
-            "allNbaTeam": "3rd",
-            "player": "Shai Gilgeous-Alexander",
-            "playerTeam": "OKC"
-          },
-          {
-            "allNbaTeam": "3rd",
-            "player": "De'Aaron Fox",
-            "playerTeam": "SAC"
-          }
-        ]
-      }
-    ]
-  },
-  "Michael Wright": {
-    "affiliations": [
-      "C. NBA.com Jackson",
-      "C. NBA.com"
-    ],
-    "votes": [
-      {
-        "year": "2023",
-        "award": "All-Defensive",
-        "picks": [
-          {
-            "allNbaTeam": "1st",
-            "player": "Jaren Jr.",
-            "playerTeam": "MEM"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Evan Mobley",
-            "playerTeam": "CLE"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Brook Lopez",
-            "playerTeam": "MIL"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Jrue Holiday",
-            "playerTeam": "MIL"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Derrick White",
-            "playerTeam": "BOS"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Giannis Antetokounmpo",
-            "playerTeam": "MIL"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "OG Anunoby",
-            "playerTeam": "TOR"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Bam Adebayo",
-            "playerTeam": "MIA"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Dillon Brooks",
-            "playerTeam": "MEM"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Alex Caruso",
-            "playerTeam": "CHI"
-          }
-        ]
-      },
-      {
-        "year": "2023",
-        "award": "All-NBA",
-        "picks": [
-          {
-            "allNbaTeam": "1st",
-            "player": "Giannis Antetokounmpo",
-            "playerTeam": "MIL"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Jayson Tatum",
-            "playerTeam": "BOS"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Nikola Joki\u0107",
-            "playerTeam": "DEN"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Luka Don\u010di\u0107",
-            "playerTeam": "DAL"
-          },
-          {
-            "allNbaTeam": "1st",
-            "player": "Shai Gilgeous-Alexander",
-            "playerTeam": "OKC"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Jaylen Brown",
-            "playerTeam": "BOS"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Jimmy Butler",
-            "playerTeam": "MIA"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Joel Embiid",
-            "playerTeam": "PHI"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Damian Lillard",
-            "playerTeam": "POR"
-          },
-          {
-            "allNbaTeam": "2nd",
-            "player": "Donovan Mitchell",
-            "playerTeam": "CLE"
-          },
-          {
-            "allNbaTeam": "3rd",
-            "player": "Julius Randle",
-            "playerTeam": "NYK"
-          },
-          {
-            "allNbaTeam": "3rd",
-            "player": "Kawhi Leonard",
-            "playerTeam": "LAC"
-          },
-          {
-            "allNbaTeam": "3rd",
-            "player": "Domantas Sabonis",
-            "playerTeam": "SAC"
-          },
-          {
-            "allNbaTeam": "3rd",
-            "player": "De'Aaron Fox",
-            "playerTeam": "SAC"
-          },
-          {
-            "allNbaTeam": "3rd",
-            "player": "Stephen Curry",
-            "playerTeam": "GSW"
           }
         ]
       }
