@@ -163219,6 +163219,48 @@
         ]
       },
       {
+        "year": "2015",
+        "award": "DPOY",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "Anthony Davis",
+            "playerTeam": "NOP"
+          },
+          {
+            "place": "2nd",
+            "player": "Tony Allen",
+            "playerTeam": "MEM"
+          },
+          {
+            "place": "3rd",
+            "player": "DeAndre Jordan",
+            "playerTeam": "LAC"
+          }
+        ]
+      },
+      {
+        "year": "2015",
+        "award": "COY",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "Mike Budenholzer",
+            "playerTeam": "ATL"
+          },
+          {
+            "place": "2nd",
+            "player": "Brad Stevens",
+            "playerTeam": "BOS"
+          },
+          {
+            "place": "3rd",
+            "player": "Jason Kidd",
+            "playerTeam": "MIL"
+          }
+        ]
+      },
+      {
         "year": "2016",
         "award": "All-Defensive",
         "picks": [
@@ -163906,6 +163948,48 @@
         ]
       },
       {
+        "year": "2015",
+        "award": "DPOY",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "Draymond Green",
+            "playerTeam": "GSW"
+          },
+          {
+            "place": "2nd",
+            "player": "DeAndre Jordan",
+            "playerTeam": "LAC"
+          },
+          {
+            "place": "3rd",
+            "player": "Kawhi Leonard",
+            "playerTeam": "SAS"
+          }
+        ]
+      },
+      {
+        "year": "2015",
+        "award": "COY",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "Steve Kerr",
+            "playerTeam": "GSW"
+          },
+          {
+            "place": "2nd",
+            "player": "Mike Budenholzer",
+            "playerTeam": "ATL"
+          },
+          {
+            "place": "3rd",
+            "player": "Jason Kidd",
+            "playerTeam": "MIL"
+          }
+        ]
+      },
+      {
         "year": "2016",
         "award": "6MOY",
         "picks": [
@@ -164390,6 +164474,48 @@
             "place": "3rd",
             "player": "Nerlens Noel",
             "playerTeam": "PHI"
+          }
+        ]
+      },
+      {
+        "year": "2015",
+        "award": "DPOY",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "Draymond Green",
+            "playerTeam": "GSW"
+          },
+          {
+            "place": "2nd",
+            "player": "Kawhi Leonard",
+            "playerTeam": "SAS"
+          },
+          {
+            "place": "3rd",
+            "player": "Andrew Bogut",
+            "playerTeam": "GSW"
+          }
+        ]
+      },
+      {
+        "year": "2015",
+        "award": "COY",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "Gregg Popovich",
+            "playerTeam": "SAS"
+          },
+          {
+            "place": "2nd",
+            "player": "Mike Budenholzer",
+            "playerTeam": "ATL"
+          },
+          {
+            "place": "3rd",
+            "player": "Steve Kerr",
+            "playerTeam": "GSW"
           }
         ]
       },
@@ -185556,6 +185682,27 @@
         ]
       },
       {
+        "year": "2015",
+        "award": "COY",
+        "picks": [
+          {
+            "place": "1st",
+            "player": "Steve Kerr",
+            "playerTeam": "GSW"
+          },
+          {
+            "place": "2nd",
+            "player": "Mike Budenholzer",
+            "playerTeam": "ATL"
+          },
+          {
+            "place": "3rd",
+            "player": "Jason Kidd",
+            "playerTeam": "MIL"
+          }
+        ]
+      },
+      {
         "year": "2016",
         "award": "6MOY",
         "picks": [
@@ -185767,426 +185914,6 @@
       }
     ]
   },
-  "Budenholzer, Mike -- Atlanta": {
-    "affiliations": [
-      "67"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "COY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "58",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "4",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "513",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Kerr, Steve -- Golden State": {
-    "affiliations": [
-      "56"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "COY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "61",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "8",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "471",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Kidd, Jason -- Milwaukee": {
-    "affiliations": [
-      "1"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "COY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "5",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "37",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "57",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Stevens, Brad -- Boston": {
-    "affiliations": [
-      "2"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "COY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "4",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "28",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "50",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Popovich, Gregg -- San Antonio": {
-    "affiliations": [
-      "3"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "COY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "23",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "38",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "McHale, Kevin -- Houston": {
-    "affiliations": [
-      "0"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "COY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "13",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "13",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Thibodeau, Tom -- Chicago": {
-    "affiliations": [
-      "1"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "COY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "1",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "2",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "10",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Snyder, Quin -- Utah": {
-    "affiliations": [
-      "0"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "COY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "1",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "4",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "7",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Blatt, David -- Cleveland": {
-    "affiliations": [
-      "0"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "COY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "3",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "3",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Rivers, Doc -- L.A. Clippers": {
-    "affiliations": [
-      "0"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "COY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "2",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "2",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Stotts, Terry -- Portland": {
-    "affiliations": [
-      "0"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "COY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "2",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "2",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Carlisle, Rick -- Dallas": {
-    "affiliations": [
-      "0"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "COY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "1",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "1",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Casey, Dwane -- Toronto": {
-    "affiliations": [
-      "0"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "COY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "1",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "1",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Hornacek, Jeff -- Phoenix": {
-    "affiliations": [
-      "0"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "COY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "1",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "1",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Williams, Monty -- New Orleans": {
-    "affiliations": [
-      "0"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "COY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "1",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "1",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
   "Mike Crispino": {
     "affiliations": [
       "MSG Network"
@@ -186381,1101 +186108,6 @@
             "place": "3rd",
             "player": "Devin Booker",
             "playerTeam": "PHX"
-          }
-        ]
-      }
-    ]
-  },
-  "Leonard, Kawhi -- SA": {
-    "affiliations": [
-      "0",
-      "37"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "DPOY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "41",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "25",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "333",
-            "playerTeam": ""
-          }
-        ]
-      },
-      {
-        "year": "2015",
-        "award": "MIP",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "1",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "1",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Green, Draymond -- GS": {
-    "affiliations": [
-      "45"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "DPOY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "25",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "17",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "317",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Jordan, DeAndre -- LAC": {
-    "affiliations": [
-      "0",
-      "32"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "DPOY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "25",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "26",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "261",
-            "playerTeam": ""
-          }
-        ]
-      },
-      {
-        "year": "2015",
-        "award": "MIP",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "1",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "3",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Davis, Anthony -- NO": {
-    "affiliations": [
-      "11"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "DPOY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "15",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "7",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "107",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Gobert, Rudy -- UTA": {
-    "affiliations": [
-      "2"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "DPOY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "4",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "11",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "33",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Bogut, Andrew -- GS": {
-    "affiliations": [
-      "0"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "DPOY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "6",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "13",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "31",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Allen, Tony -- MEM": {
-    "affiliations": [
-      "1"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "DPOY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "4",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "12",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "29",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Duncan, Tim -- SA": {
-    "affiliations": [
-      "1"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "DPOY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "1",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "4",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "12",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Kidd-Gilchrist, Michael -- CHA": {
-    "affiliations": [
-      "0"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "DPOY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "2",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "3",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "9",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Butler, Jimmy -- CHI": {
-    "affiliations": [
-      "0"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "DPOY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "2",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "1",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "7",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Gasol, Marc -- MEM": {
-    "affiliations": [
-      "0"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "DPOY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "2",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "1",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "7",
-            "playerTeam": ""
-          }
-        ]
-      },
-      {
-        "year": "2015",
-        "award": "MIP",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "1",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "1",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Noah, Joakim -- CHI": {
-    "affiliations": [
-      "0"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "DPOY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "1",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "1",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "4",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "James, LeBron -- CLE": {
-    "affiliations": [
-      "0"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "DPOY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "3",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "3",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Ariza, Trevor -- HOU": {
-    "affiliations": [
-      "0"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "DPOY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "1",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "3",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Beverley, Patrick -- HOU": {
-    "affiliations": [
-      "0"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "DPOY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "1",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "1",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Carroll, DeMarre -- ATL": {
-    "affiliations": [
-      "0",
-      "1"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "DPOY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "1",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "1",
-            "playerTeam": ""
-          }
-        ]
-      },
-      {
-        "year": "2015",
-        "award": "MIP",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "5",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Noel, Nerlens -- PHI": {
-    "affiliations": [
-      "0"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "DPOY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "1",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "1",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Paul, Chris -- LAC": {
-    "affiliations": [
-      "0"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "DPOY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "1",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "1",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Whiteside, Hassan -- MIA": {
-    "affiliations": [
-      "0"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "DPOY",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "1",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "1",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Zeller, Tyler -- BOS": {
-    "affiliations": [
-      "1"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "MIP",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "5",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Cousins, DeMarcus -- SAC": {
-    "affiliations": [
-      "0"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "MIP",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "1",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "1",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "4",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Middleton, Khris -- MIL": {
-    "affiliations": [
-      "0"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "MIP",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "4",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "4",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Irving, Kyrie -- CLE": {
-    "affiliations": [
-      "0"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "MIP",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "3",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "3",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Oladipo, Victor -- ORL": {
-    "affiliations": [
-      "0"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "MIP",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "1",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "3",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Crowder, Jae -- BOS": {
-    "affiliations": [
-      "0"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "MIP",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "1",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "3",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Caldwell-Pope, Kentavious -- DET": {
-    "affiliations": [
-      "0"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "MIP",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "2",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "2",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Vucevic, Nikola -- ORL": {
-    "affiliations": [
-      "0"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "MIP",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "2",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "2",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Covington, Robert -- PHI": {
-    "affiliations": [
-      "0"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "MIP",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "1",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "1",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Evans, Tyreke -- NO": {
-    "affiliations": [
-      "0"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "MIP",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "1",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "1",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Favors, Derrick -- UTA": {
-    "affiliations": [
-      "0"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "MIP",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "1",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "1",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Harris, Tobias -- ORL": {
-    "affiliations": [
-      "0"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "MIP",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "1",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "1",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Hayward, Gordon -- UTA": {
-    "affiliations": [
-      "0"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "MIP",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "1",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "1",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Hill, George -- IND": {
-    "affiliations": [
-      "0"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "MIP",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "1",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "1",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Kanter, Enes -- OKC": {
-    "affiliations": [
-      "0"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "MIP",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "1",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "1",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Knight, Brandon -- PHO": {
-    "affiliations": [
-      "0"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "MIP",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "1",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "1",
-            "playerTeam": ""
-          }
-        ]
-      }
-    ]
-  },
-  "Leonard, Meyers -- POR": {
-    "affiliations": [
-      "0"
-    ],
-    "votes": [
-      {
-        "year": "2015",
-        "award": "MIP",
-        "picks": [
-          {
-            "place": "1st",
-            "player": "0",
-            "playerTeam": ""
-          },
-          {
-            "place": "2nd",
-            "player": "1",
-            "playerTeam": ""
-          },
-          {
-            "place": "3rd",
-            "player": "1",
-            "playerTeam": ""
           }
         ]
       }
