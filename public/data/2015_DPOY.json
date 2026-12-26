@@ -2650,401 +2650,65 @@
       ]
     },
     {
-      "voter": "Leonard, Kawhi -- SA",
-      "affiliation": "37",
+      "voter": "Tom Heinsohn",
+      "affiliation": "Comcast SportsNet",
       "picks": [
         {
           "place": "1st",
-          "player": "41",
-          "playerTeam": ""
+          "player": "Anthony Davis",
+          "playerTeam": "NOP"
         },
         {
           "place": "2nd",
-          "player": "25",
-          "playerTeam": ""
+          "player": "Tony Allen",
+          "playerTeam": "MEM"
         },
         {
           "place": "3rd",
-          "player": "333",
-          "playerTeam": ""
+          "player": "DeAndre Jordan",
+          "playerTeam": "LAC"
         }
       ]
     },
     {
-      "voter": "Green, Draymond -- GS",
-      "affiliation": "45",
+      "voter": "Vince Ellis",
+      "affiliation": "Detroit Free Press",
       "picks": [
         {
           "place": "1st",
-          "player": "25",
-          "playerTeam": ""
+          "player": "Draymond Green",
+          "playerTeam": "GSW"
         },
         {
           "place": "2nd",
-          "player": "17",
-          "playerTeam": ""
+          "player": "DeAndre Jordan",
+          "playerTeam": "LAC"
         },
         {
           "place": "3rd",
-          "player": "317",
-          "playerTeam": ""
+          "player": "Kawhi Leonard",
+          "playerTeam": "SAS"
         }
       ]
     },
     {
-      "voter": "Jordan, DeAndre -- LAC",
-      "affiliation": "32",
+      "voter": "Zach Lowe",
+      "affiliation": "Grantland",
       "picks": [
         {
           "place": "1st",
-          "player": "25",
-          "playerTeam": ""
+          "player": "Draymond Green",
+          "playerTeam": "GSW"
         },
         {
           "place": "2nd",
-          "player": "26",
-          "playerTeam": ""
+          "player": "Kawhi Leonard",
+          "playerTeam": "SAS"
         },
         {
           "place": "3rd",
-          "player": "261",
-          "playerTeam": ""
-        }
-      ]
-    },
-    {
-      "voter": "Davis, Anthony -- NO",
-      "affiliation": "11",
-      "picks": [
-        {
-          "place": "1st",
-          "player": "15",
-          "playerTeam": ""
-        },
-        {
-          "place": "2nd",
-          "player": "7",
-          "playerTeam": ""
-        },
-        {
-          "place": "3rd",
-          "player": "107",
-          "playerTeam": ""
-        }
-      ]
-    },
-    {
-      "voter": "Gobert, Rudy -- UTA",
-      "affiliation": "2",
-      "picks": [
-        {
-          "place": "1st",
-          "player": "4",
-          "playerTeam": ""
-        },
-        {
-          "place": "2nd",
-          "player": "11",
-          "playerTeam": ""
-        },
-        {
-          "place": "3rd",
-          "player": "33",
-          "playerTeam": ""
-        }
-      ]
-    },
-    {
-      "voter": "Bogut, Andrew -- GS",
-      "affiliation": "0",
-      "picks": [
-        {
-          "place": "1st",
-          "player": "6",
-          "playerTeam": ""
-        },
-        {
-          "place": "2nd",
-          "player": "13",
-          "playerTeam": ""
-        },
-        {
-          "place": "3rd",
-          "player": "31",
-          "playerTeam": ""
-        }
-      ]
-    },
-    {
-      "voter": "Allen, Tony -- MEM",
-      "affiliation": "1",
-      "picks": [
-        {
-          "place": "1st",
-          "player": "4",
-          "playerTeam": ""
-        },
-        {
-          "place": "2nd",
-          "player": "12",
-          "playerTeam": ""
-        },
-        {
-          "place": "3rd",
-          "player": "29",
-          "playerTeam": ""
-        }
-      ]
-    },
-    {
-      "voter": "Duncan, Tim -- SA",
-      "affiliation": "1",
-      "picks": [
-        {
-          "place": "1st",
-          "player": "1",
-          "playerTeam": ""
-        },
-        {
-          "place": "2nd",
-          "player": "4",
-          "playerTeam": ""
-        },
-        {
-          "place": "3rd",
-          "player": "12",
-          "playerTeam": ""
-        }
-      ]
-    },
-    {
-      "voter": "Kidd-Gilchrist, Michael -- CHA",
-      "affiliation": "0",
-      "picks": [
-        {
-          "place": "1st",
-          "player": "2",
-          "playerTeam": ""
-        },
-        {
-          "place": "2nd",
-          "player": "3",
-          "playerTeam": ""
-        },
-        {
-          "place": "3rd",
-          "player": "9",
-          "playerTeam": ""
-        }
-      ]
-    },
-    {
-      "voter": "Butler, Jimmy -- CHI",
-      "affiliation": "0",
-      "picks": [
-        {
-          "place": "1st",
-          "player": "2",
-          "playerTeam": ""
-        },
-        {
-          "place": "2nd",
-          "player": "1",
-          "playerTeam": ""
-        },
-        {
-          "place": "3rd",
-          "player": "7",
-          "playerTeam": ""
-        }
-      ]
-    },
-    {
-      "voter": "Gasol, Marc -- MEM",
-      "affiliation": "0",
-      "picks": [
-        {
-          "place": "1st",
-          "player": "2",
-          "playerTeam": ""
-        },
-        {
-          "place": "2nd",
-          "player": "1",
-          "playerTeam": ""
-        },
-        {
-          "place": "3rd",
-          "player": "7",
-          "playerTeam": ""
-        }
-      ]
-    },
-    {
-      "voter": "Noah, Joakim -- CHI",
-      "affiliation": "0",
-      "picks": [
-        {
-          "place": "1st",
-          "player": "1",
-          "playerTeam": ""
-        },
-        {
-          "place": "2nd",
-          "player": "1",
-          "playerTeam": ""
-        },
-        {
-          "place": "3rd",
-          "player": "4",
-          "playerTeam": ""
-        }
-      ]
-    },
-    {
-      "voter": "James, LeBron -- CLE",
-      "affiliation": "0",
-      "picks": [
-        {
-          "place": "1st",
-          "player": "0",
-          "playerTeam": ""
-        },
-        {
-          "place": "2nd",
-          "player": "3",
-          "playerTeam": ""
-        },
-        {
-          "place": "3rd",
-          "player": "3",
-          "playerTeam": ""
-        }
-      ]
-    },
-    {
-      "voter": "Ariza, Trevor -- HOU",
-      "affiliation": "0",
-      "picks": [
-        {
-          "place": "1st",
-          "player": "1",
-          "playerTeam": ""
-        },
-        {
-          "place": "2nd",
-          "player": "0",
-          "playerTeam": ""
-        },
-        {
-          "place": "3rd",
-          "player": "3",
-          "playerTeam": ""
-        }
-      ]
-    },
-    {
-      "voter": "Beverley, Patrick -- HOU",
-      "affiliation": "0",
-      "picks": [
-        {
-          "place": "1st",
-          "player": "0",
-          "playerTeam": ""
-        },
-        {
-          "place": "2nd",
-          "player": "1",
-          "playerTeam": ""
-        },
-        {
-          "place": "3rd",
-          "player": "1",
-          "playerTeam": ""
-        }
-      ]
-    },
-    {
-      "voter": "Carroll, DeMarre -- ATL",
-      "affiliation": "0",
-      "picks": [
-        {
-          "place": "1st",
-          "player": "0",
-          "playerTeam": ""
-        },
-        {
-          "place": "2nd",
-          "player": "1",
-          "playerTeam": ""
-        },
-        {
-          "place": "3rd",
-          "player": "1",
-          "playerTeam": ""
-        }
-      ]
-    },
-    {
-      "voter": "Noel, Nerlens -- PHI",
-      "affiliation": "0",
-      "picks": [
-        {
-          "place": "1st",
-          "player": "0",
-          "playerTeam": ""
-        },
-        {
-          "place": "2nd",
-          "player": "1",
-          "playerTeam": ""
-        },
-        {
-          "place": "3rd",
-          "player": "1",
-          "playerTeam": ""
-        }
-      ]
-    },
-    {
-      "voter": "Paul, Chris -- LAC",
-      "affiliation": "0",
-      "picks": [
-        {
-          "place": "1st",
-          "player": "0",
-          "playerTeam": ""
-        },
-        {
-          "place": "2nd",
-          "player": "1",
-          "playerTeam": ""
-        },
-        {
-          "place": "3rd",
-          "player": "1",
-          "playerTeam": ""
-        }
-      ]
-    },
-    {
-      "voter": "Whiteside, Hassan -- MIA",
-      "affiliation": "0",
-      "picks": [
-        {
-          "place": "1st",
-          "player": "0",
-          "playerTeam": ""
-        },
-        {
-          "place": "2nd",
-          "player": "1",
-          "playerTeam": ""
-        },
-        {
-          "place": "3rd",
-          "player": "1",
-          "playerTeam": ""
+          "player": "Andrew Bogut",
+          "playerTeam": "GSW"
         }
       ]
     }

@@ -2650,317 +2650,86 @@
       ]
     },
     {
-      "voter": "Budenholzer, Mike -- Atlanta",
-      "affiliation": "67",
+      "voter": "Tom Heinsohn",
+      "affiliation": "Comcast SportsNet",
       "picks": [
         {
           "place": "1st",
-          "player": "58",
-          "playerTeam": ""
+          "player": "Mike Budenholzer",
+          "playerTeam": "ATL"
         },
         {
           "place": "2nd",
-          "player": "4",
-          "playerTeam": ""
+          "player": "Brad Stevens",
+          "playerTeam": "BOS"
         },
         {
           "place": "3rd",
-          "player": "513",
-          "playerTeam": ""
+          "player": "Jason Kidd",
+          "playerTeam": "MIL"
         }
       ]
     },
     {
-      "voter": "Kerr, Steve -- Golden State",
-      "affiliation": "56",
+      "voter": "Vince Ellis",
+      "affiliation": "Detroit Free Press",
       "picks": [
         {
           "place": "1st",
-          "player": "61",
-          "playerTeam": ""
+          "player": "Steve Kerr",
+          "playerTeam": "GSW"
         },
         {
           "place": "2nd",
-          "player": "8",
-          "playerTeam": ""
+          "player": "Mike Budenholzer",
+          "playerTeam": "ATL"
         },
         {
           "place": "3rd",
-          "player": "471",
-          "playerTeam": ""
+          "player": "Jason Kidd",
+          "playerTeam": "MIL"
         }
       ]
     },
     {
-      "voter": "Kidd, Jason -- Milwaukee",
-      "affiliation": "1",
+      "voter": "Walt Frazier",
+      "affiliation": "MSG Network",
       "picks": [
         {
           "place": "1st",
-          "player": "5",
-          "playerTeam": ""
+          "player": "Steve Kerr",
+          "playerTeam": "GSW"
         },
         {
           "place": "2nd",
-          "player": "37",
-          "playerTeam": ""
+          "player": "Mike Budenholzer",
+          "playerTeam": "ATL"
         },
         {
           "place": "3rd",
-          "player": "57",
-          "playerTeam": ""
+          "player": "Jason Kidd",
+          "playerTeam": "MIL"
         }
       ]
     },
     {
-      "voter": "Stevens, Brad -- Boston",
-      "affiliation": "2",
+      "voter": "Zach Lowe",
+      "affiliation": "Grantland",
       "picks": [
         {
           "place": "1st",
-          "player": "4",
-          "playerTeam": ""
+          "player": "Gregg Popovich",
+          "playerTeam": "SAS"
         },
         {
           "place": "2nd",
-          "player": "28",
-          "playerTeam": ""
+          "player": "Mike Budenholzer",
+          "playerTeam": "ATL"
         },
         {
           "place": "3rd",
-          "player": "50",
-          "playerTeam": ""
-        }
-      ]
-    },
-    {
-      "voter": "Popovich, Gregg -- San Antonio",
-      "affiliation": "3",
-      "picks": [
-        {
-          "place": "1st",
-          "player": "0",
-          "playerTeam": ""
-        },
-        {
-          "place": "2nd",
-          "player": "23",
-          "playerTeam": ""
-        },
-        {
-          "place": "3rd",
-          "player": "38",
-          "playerTeam": ""
-        }
-      ]
-    },
-    {
-      "voter": "McHale, Kevin -- Houston",
-      "affiliation": "0",
-      "picks": [
-        {
-          "place": "1st",
-          "player": "0",
-          "playerTeam": ""
-        },
-        {
-          "place": "2nd",
-          "player": "13",
-          "playerTeam": ""
-        },
-        {
-          "place": "3rd",
-          "player": "13",
-          "playerTeam": ""
-        }
-      ]
-    },
-    {
-      "voter": "Thibodeau, Tom -- Chicago",
-      "affiliation": "1",
-      "picks": [
-        {
-          "place": "1st",
-          "player": "1",
-          "playerTeam": ""
-        },
-        {
-          "place": "2nd",
-          "player": "2",
-          "playerTeam": ""
-        },
-        {
-          "place": "3rd",
-          "player": "10",
-          "playerTeam": ""
-        }
-      ]
-    },
-    {
-      "voter": "Snyder, Quin -- Utah",
-      "affiliation": "0",
-      "picks": [
-        {
-          "place": "1st",
-          "player": "1",
-          "playerTeam": ""
-        },
-        {
-          "place": "2nd",
-          "player": "4",
-          "playerTeam": ""
-        },
-        {
-          "place": "3rd",
-          "player": "7",
-          "playerTeam": ""
-        }
-      ]
-    },
-    {
-      "voter": "Blatt, David -- Cleveland",
-      "affiliation": "0",
-      "picks": [
-        {
-          "place": "1st",
-          "player": "0",
-          "playerTeam": ""
-        },
-        {
-          "place": "2nd",
-          "player": "3",
-          "playerTeam": ""
-        },
-        {
-          "place": "3rd",
-          "player": "3",
-          "playerTeam": ""
-        }
-      ]
-    },
-    {
-      "voter": "Rivers, Doc -- L.A. Clippers",
-      "affiliation": "0",
-      "picks": [
-        {
-          "place": "1st",
-          "player": "0",
-          "playerTeam": ""
-        },
-        {
-          "place": "2nd",
-          "player": "2",
-          "playerTeam": ""
-        },
-        {
-          "place": "3rd",
-          "player": "2",
-          "playerTeam": ""
-        }
-      ]
-    },
-    {
-      "voter": "Stotts, Terry -- Portland",
-      "affiliation": "0",
-      "picks": [
-        {
-          "place": "1st",
-          "player": "0",
-          "playerTeam": ""
-        },
-        {
-          "place": "2nd",
-          "player": "2",
-          "playerTeam": ""
-        },
-        {
-          "place": "3rd",
-          "player": "2",
-          "playerTeam": ""
-        }
-      ]
-    },
-    {
-      "voter": "Carlisle, Rick -- Dallas",
-      "affiliation": "0",
-      "picks": [
-        {
-          "place": "1st",
-          "player": "0",
-          "playerTeam": ""
-        },
-        {
-          "place": "2nd",
-          "player": "1",
-          "playerTeam": ""
-        },
-        {
-          "place": "3rd",
-          "player": "1",
-          "playerTeam": ""
-        }
-      ]
-    },
-    {
-      "voter": "Casey, Dwane -- Toronto",
-      "affiliation": "0",
-      "picks": [
-        {
-          "place": "1st",
-          "player": "0",
-          "playerTeam": ""
-        },
-        {
-          "place": "2nd",
-          "player": "1",
-          "playerTeam": ""
-        },
-        {
-          "place": "3rd",
-          "player": "1",
-          "playerTeam": ""
-        }
-      ]
-    },
-    {
-      "voter": "Hornacek, Jeff -- Phoenix",
-      "affiliation": "0",
-      "picks": [
-        {
-          "place": "1st",
-          "player": "0",
-          "playerTeam": ""
-        },
-        {
-          "place": "2nd",
-          "player": "1",
-          "playerTeam": ""
-        },
-        {
-          "place": "3rd",
-          "player": "1",
-          "playerTeam": ""
-        }
-      ]
-    },
-    {
-      "voter": "Williams, Monty -- New Orleans",
-      "affiliation": "0",
-      "picks": [
-        {
-          "place": "1st",
-          "player": "0",
-          "playerTeam": ""
-        },
-        {
-          "place": "2nd",
-          "player": "1",
-          "playerTeam": ""
-        },
-        {
-          "place": "3rd",
-          "player": "1",
-          "playerTeam": ""
+          "player": "Steve Kerr",
+          "playerTeam": "GSW"
         }
       ]
     }
