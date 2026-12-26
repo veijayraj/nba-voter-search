@@ -1307,3 +1307,217 @@ button {
 .mt-md { margin-top: var(--spacing-md); }
 .mb-lg { margin-bottom: var(--spacing-lg); }
 .gap-lg { gap: var(--spacing-lg); }
+
+/* ============================================================================
+   LEAN PAGE
+   ============================================================================ */
+
+.lean-awards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-xl);
+}
+
+.lean-chip {
+  padding: 4px var(--spacing-md);
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--slate);
+  cursor: pointer;
+}
+
+.lean-chip.active {
+  background: var(--dark2);
+  color: var(--sand);
+  border-color: var(--dark2);
+}
+
+.lean-sortable { cursor: pointer; user-select: none; }
+.lean-row { cursor: pointer; }
+.lean-pos { color: #2f7d4f; font-weight: 600; }
+.lean-neg { color: var(--rust); font-weight: 600; }
+
+.lean-detail > td {
+  background: var(--cream);
+  padding: var(--spacing-md) var(--spacing-lg);
+}
+
+.lean-subtable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.lean-subtable th,
+.lean-subtable td {
+  padding: 4px var(--spacing-md);
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+.lean-subtable th {
+  font-family: var(--font-display);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--rust);
+}
+
+.lean-footnote {
+  font-size: 0.8rem;
+  color: var(--slate);
+  margin-bottom: var(--spacing-xl);
+}
+
+.lean-empty {
+  background: var(--bg-primary);
+  padding: var(--spacing-2xl);
+  text-align: center;
+  color: var(--text-tertiary);
+}
+
+@media (max-width: 768px) {
+  .lean-table th:nth-child(5),
+  .lean-table td:nth-child(5) { display: none; }
+  .lean-detail > td { overflow-x: auto; }
+}
+
+.lean-of { color: var(--slate); font-size: 0.85em; }
+
+.lean-card {
+  background: var(--parchment);
+  border: 1px solid var(--border);
+  padding: var(--spacing-xl);
+  margin-bottom: var(--spacing-lg);
+}
+
+.lean-card .vote-table-wrapper { margin-top: var(--spacing-md); margin-bottom: var(--spacing-md); border: none; overflow: visible; }
+
+.lean-card-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 4vw, 2.2rem);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--dark);
+  margin: 0 0 var(--spacing-xs);
+  text-align: left;
+}
+
+.lean-card-sub {
+  color: var(--slate);
+  margin: 0 0 var(--spacing-xs);
+  font-size: 0.85rem;
+}
+
+.lean-card-foot {
+  color: var(--slate);
+  font-size: 0.75rem;
+  margin: 0;
+}
+
+.lean-hover-cell { position: relative; }
+.lean-hover-trigger {
+  font-size: 12px;
+  color: var(--rust);
+  border-bottom: 1px dotted var(--rust);
+  cursor: help;
+}
+
+.lean-popup {
+  display: none;
+  position: absolute;
+  right: 0;
+  top: 100%;
+  z-index: 30;
+  width: 300px;
+  padding: var(--spacing-md);
+  background: var(--dark);
+  color: var(--cream);
+  font-size: 13px;
+  line-height: 1.4;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+  text-align: left;
+}
+
+.lean-popup.up { top: auto; bottom: 100%; }
+.lean-hover-cell:hover .lean-popup,
+.lean-hover-cell:focus .lean-popup,
+.lean-hover-cell:focus-within .lean-popup { display: block; }
+
+.lean-popup-title {
+  font-family: var(--font-display);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--sand);
+  margin-bottom: var(--spacing-sm);
+}
+
+.lean-popup-item + .lean-popup-item {
+  margin-top: var(--spacing-sm);
+  padding-top: var(--spacing-sm);
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.lean-popup-math { color: var(--sand); }
+
+/* Larger rank and name so a screenshot of the card reads at a glance */
+.lean-card .lean-table td { padding-top: var(--spacing-md); padding-bottom: var(--spacing-md); }
+.lean-card .lean-table td:nth-child(1) {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--rust);
+  width: 1%;
+}
+.lean-card .lean-table td:nth-child(2) .voter-link { font-size: 1.2rem; font-weight: 700; }
+.lean-card .lean-table td:nth-child(3) { font-size: 1.15rem; }
+
+/* Screenshot view: only the results card is shown */
+.lean-shot-btn {
+  margin-bottom: var(--spacing-lg);
+  padding: 6px var(--spacing-lg);
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  background: var(--dark2);
+  color: var(--sand);
+  border: none;
+  cursor: pointer;
+}
+
+.lean-shot-hint { display: none; }
+
+body.lean-shot .site-header,
+body.lean-shot .lean-noshot { display: none !important; }
+
+body.lean-shot .lean-card {
+  max-width: 1000px;
+  margin: var(--spacing-2xl) auto var(--spacing-md);
+}
+
+body.lean-shot .lean-shot-hint {
+  display: block;
+  text-align: center;
+  color: var(--slate);
+  font-size: 0.75rem;
+}
+
+.lean-card-line {
+  font-family: var(--font-display);
+  font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--dark3);
+  margin: 0 0 var(--spacing-xs);
+  text-align: left;
+}
