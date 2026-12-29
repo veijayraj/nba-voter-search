@@ -59,6 +59,7 @@ function App() {
   const [selectedVoter, setSelectedVoter] = useState<string | null>(initial.voter);
   const [selectedPlayer, setSelectedPlayer] = useState<string | null>(initial.player);
   const [navStack, setNavStack] = useState<NavEntry[]>([]);
+  const [leanVoter, setLeanVoter] = useState<string | null>(null);
 
   // Search tab state — initialised from URL
   const [year, setYear] = useState(initial.year);
@@ -129,6 +130,14 @@ function App() {
     window.location.hash = `player/${encodeURIComponent(player)}`;
   };
 
+  // From a voter profile: open the Lean tab pre-set to that voter.
+  const handleLeanClick = (voter: string) => {
+    setNavStack([]);
+    setLeanVoter(voter);
+    setTab("lean");
+    history.replaceState(null, "", window.location.pathname + window.location.search);
+  };
+
   const handleBack = () => {
     const prev = navStack[navStack.length - 1];
     setNavStack(s => s.slice(0, -1));
@@ -149,6 +158,7 @@ function App() {
 
   const handleTabChange = (newTab: Tab) => {
     setNavStack([]);
+    setLeanVoter(null);
     setTab(newTab);
     // Search hash is managed by the filter-sync useEffect; handle other tabs manually
     if (newTab === "voters" && selectedVoter) {
@@ -180,6 +190,7 @@ function App() {
           onBack={handleBack}
           onPlayerClick={handlePlayerClick}
           onVoterClick={handleVoterClick}
+          onLeanClick={handleLeanClick}
         />
       );
     }
@@ -366,7 +377,7 @@ function App() {
 
         {tab === "voters" && renderVotersTab()}
         {tab === "players" && renderPlayersTab()}
-        {tab === "lean" && <LeanPage onVoterClick={handleVoterClick} />}
+        {tab === "lean" && <LeanPage key={leanVoter ?? ""} onVoterClick={handleVoterClick} initialVoter={leanVoter} />}
         {tab === "analytics" && <AnalyticsPage />}
       </div>
     </div>
