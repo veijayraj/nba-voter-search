@@ -23,9 +23,10 @@ interface VoterProfileProps {
   onBack: () => void;
   onPlayerClick: (player: string) => void;
   onVoterClick: (voter: string) => void;
+  onLeanClick?: (voter: string) => void;
 }
 
-export function VoterProfile({ voter, onBack, onPlayerClick, onVoterClick }: VoterProfileProps) {
+export function VoterProfile({ voter, onBack, onPlayerClick, onVoterClick, onLeanClick }: VoterProfileProps) {
   const [data, setData] = useState<VoterData | null>(null);
   const [loading, setLoading] = useState(true);
   const [selectedYears, setSelectedYears] = useState<string[]>([]);
@@ -133,6 +134,9 @@ export function VoterProfile({ voter, onBack, onPlayerClick, onVoterClick }: Vot
         <div className="voter-header">
           <h1 className="voter-name">{voter}</h1>
           <p className="voter-affiliations">{data.affiliations.filter(a => a).join(" • ")}</p>
+          {onLeanClick && (
+            <button className="lean-chip lean-view-btn" onClick={() => onLeanClick(voter)}>View lean →</button>
+          )}
         </div>
 
         <div className="voter-filters">

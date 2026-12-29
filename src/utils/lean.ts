@@ -209,6 +209,85 @@ export function computeLean(data: LeanData, f: LeanFilter): LeanResult {
   return { rows, median, stdev };
 }
 
+// ---- One voter's lean across all teams (or all players) ----------------------
+
+export interface TargetLean {
+  key: string;        // team code, or accent-stripped lowercase player name
+  label: string;      // team code, or player display name
+  ballots: number;    // ballots in which the panel gave this team/player any votes
+  net: number;        // Σ (voter points − panel average)
+  deltas: BallotDelta[];
+}
+
+export interface VoterLeanResult {
+  totalBallots: number; // all ballots this voter cast within the filter
+  rows: TargetLean[];
+}
+
+export interface VoterLeanFilter {
+  yearFrom: string;
+  yearTo: string;
+  awards: string[];
+  minBallots: number;
+  group: "team" | "player";
+}
+
+const normName = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+
+// Same math as computeLean, run for every team (or player) for a single voter.
+export function computeVoterLean(data: LeanData, voter: string, f: VoterLeanFilter): VoterLeanResult {
+  const groupOf = (player: string, team: string) => (f.group === "team" ? team : normName(player));
+  const rows = new Map<string, TargetLean>();
+  let totalBallots = 0;
+
+  for (const b of data.ballots) {
+    if (b.voter !== voter || b.year < f.yearFrom || b.year > f.yearTo || !f.awards.includes(b.award)) continue;
+    totalBallots++;
+    const panel = data.panel[`${b.year}|${b.award}`];
+    if (!panel) continue;
+
+    const expected = new Map<string, number>();
+    const labels = new Map<string, string>();
+    for (const [k, mean] of panel) {
+      const i = k.lastIndexOf("|");
+      const player = k.slice(0, i), team = k.slice(i + 1);
+      const g = groupOf(player, team);
+      expected.set(g, (expected.get(g) ?? 0) + mean);
+      if (!labels.has(g)) labels.set(g, f.group === "team" ? team : player);
+    }
+
+    const actual = new Map<string, number>();
+    const picks = new Map<string, { player: string; slot: string }[]>();
+    for (const e of b.entries) {
+      const g = groupOf(e.player, e.team);
+      actual.set(g, (actual.get(g) ?? 0) + e.pts);
+      const list = picks.get(g) ?? [];
+      list.push({ player: e.player, slot: e.slot });
+      picks.set(g, list);
+    }
+
+    for (const [g, exp] of expected) {
+      if (exp <= 0) continue;
+      const act = actual.get(g) ?? 0;
+      let row = rows.get(g);
+      if (!row) {
+        row = { key: g, label: labels.get(g) ?? g, ballots: 0, net: 0, deltas: [] };
+        rows.set(g, row);
+      }
+      row.ballots++;
+      row.net += act - exp;
+      row.deltas.push({
+        year: b.year, award: b.award, picks: picks.get(g) ?? [],
+        actual: act, expected: exp, delta: act - exp,
+      });
+    }
+  }
+
+  const kept = [...rows.values()].filter(r => r.ballots >= f.minBallots);
+  for (const r of kept) r.deltas.sort((a, b) => Math.abs(b.delta) - Math.abs(a.delta));
+  return { totalBallots, rows: kept };
+}
+
 let cache: Promise<LeanData> | null = null;
 export function loadLeanData(): Promise<LeanData> {
   cache ??= fetch("./data/voters.json").then(r => r.json()).then(buildLeanData).catch(e => { cache = null; throw e; });
